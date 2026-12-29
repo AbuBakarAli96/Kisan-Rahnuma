@@ -1,0 +1,38 @@
+{
+  "name": "Farmers Call Query (KCC) Data",
+  "url": "https://www.kaggle.com/datasets/daskoushik/farmers-call-query-data-qa",
+  "raw_rows": 178939,
+  "columns": [
+    "questions",
+    "answers"
+  ],
+  "missing": {
+    "questions": 0,
+    "answers": 123
+  },
+  "stages": [
+    {
+      "stage": "Original rows",
+      "rows": 178939
+    },
+    {
+      "stage": "Nonempty Q&A",
+      "rows": 178815
+    },
+    {
+      "stage": "Distinct questions",
+      "rows": 83335
+    },
+    {
+      "stage": "One supported crop",
+      "rows": 7949
+    }
+  ],
+  "clean_rows": 7949,
+  "crop_counts": {
+    "rice": 7760,
+    "wheat": 178,
+    "cotton": 11
+  },
+  "note": "One explicitly named supported crop; no original text, type labels or locations are exported. Historical Indian data, not a representative Pakistani sample."
+}

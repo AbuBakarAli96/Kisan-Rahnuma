@@ -1,0 +1,88 @@
+{
+  "stages": [
+    {
+      "stage": "Raw source",
+      "rows": 3065441
+    },
+    {
+      "stage": "Non-empty text",
+      "rows": 3065417
+    },
+    {
+      "stage": "Three crops",
+      "rows": 406696
+    },
+    {
+      "stage": "Supported agronomic labels",
+      "rows": 272788
+    },
+    {
+      "stage": "Relevant and unique questions",
+      "rows": 54927
+    },
+    {
+      "stage": "Rare labels removed",
+      "rows": 54927
+    },
+    {
+      "stage": "Reproducible local sample",
+      "rows": 30000
+    }
+  ],
+  "before_class_balance": {
+    "Plant Protection": 136429,
+    "Weather": 71105,
+    "Nutrient Management": 29459,
+    "Varieties": 27286,
+    "Fertilizer Use And Availability": 24391,
+    "Weed Management": 21519,
+    "Cultural Practices": 21168,
+    "Market Information": 20675,
+    "187": 17503,
+    "Seeds": 8474,
+    "Bio-Pesticides And Bio-Fertilizers": 8186,
+    "Government Schemes": 7501,
+    "Field Preparation": 3128,
+    "Sowing Time And Weather": 2842,
+    "Crop Insurance": 1888,
+    "Training And Exposure Visits": 1296,
+    "Water Management": 934,
+    "Agriculture Mechanization": 743,
+    "Credit": 526,
+    "Soil Testing": 446,
+    "Storage": 369,
+    "Organic Farming": 285,
+    "Post Harvest Preservation": 227,
+    "Soil Health Card": 116,
+    "Power, Roads Etc.": 111,
+    "184": 50,
+    "0": 31,
+    "183": 6,
+    "Seeds And Planting Material": 1,
+    "189": 1
+  },
+  "final_class_balance": {
+    "Plant Protection": 12208,
+    "Nutrient Management": 6395,
+    "Seeds & Varieties": 4812,
+    "Cultural Practices": 4074,
+    "Weed Management": 2267,
+    "Water Management": 244
+  },
+  "data_version": "738ca6fc07497fb40fc9299823cce59c3e0db426",
+  "label_mapping": {
+    "Fertilizer Use And Availability": "Nutrient Management",
+    "Seeds + Varieties": "Seeds & Varieties",
+    "Field Preparation": "Cultural Practices",
+    "excluded": "Numeric 187, ambiguous Bio-Pesticides And Bio-Fertilizers, non-target and non-farming categories"
+  },
+  "note": "Non-probability local sample of Indian historical KCC data. Answers withheld.",
+  "grouped_class_balance_before": {
+    "Plant Protection": 136429,
+    "Nutrient Management": 53850,
+    "Seeds & Varieties": 35760,
+    "Weed Management": 21519,
+    "Cultural Practices": 24296,
+    "Water Management": 934
+  }
+}

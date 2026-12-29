@@ -1,0 +1,2607 @@
+[
+  {
+    "id": "D01",
+    "crop": "wheat",
+    "problem": "Yellow rust",
+    "title": "Stripe Rust and Leaf Rust Developing in Winter Wheat",
+    "publisher": "South Dakota State University Extension",
+    "url": "https://extension.sdstate.edu/stripe-rust-and-leaf-rust-developing-winter-wheat",
+    "date": "2022-02-09",
+    "page": null,
+    "text": "Yellow or orange raised lesions aligned in stripes on wheat leaves are characteristic of stripe rust. Leaf rust can look similar, with scattered orange-brown lesions. Scout the field and have the symptoms confirmed by an agriculture specialist.",
+    "keywords": "yellow stripe stripes rust pustules orange powder leaf disease",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect several plants for raised yellow-orange stripes, rather than scattered spots.",
+      "Ask a local agriculture officer to confirm the rust type before treatment."
+    ],
+    "topics": [
+      "stripe_rust"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D02",
+    "crop": "wheat",
+    "problem": "Leaf rust",
+    "title": "Leaf, Stem, and Stripe Rust Diseases of Wheat",
+    "publisher": "New Mexico State University Extension",
+    "url": "https://pubs.nmsu.edu/_a/A415/",
+    "date": "2016",
+    "page": null,
+    "text": "Leaf rust commonly creates orange pustules on foliage; a yellow margin can occur. Compare lesion position and appearance with stripe and stem rust. Obtain expert identification before treating.",
+    "keywords": "orange brown leaf rust spots pustules dust disease",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare scattered orange pustules with yellow stripes and stem lesions.",
+      "Have the rust identified locally before deciding on treatment."
+    ],
+    "topics": [
+      "leaf_rust"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D03",
+    "crop": "wheat",
+    "problem": "Yellow rust",
+    "title": "Stripe Rust",
+    "publisher": "Washington State University Extension",
+    "url": "https://smallgrains.wsu.edu/disease-resources/foliar-fungal-diseases/stripe-rust/",
+    "date": "not stated",
+    "page": null,
+    "text": "Stripe rust is favored by cool conditions. Inspect susceptible wheat for elongated yellow-orange lesions and monitor whether the disease spreads.",
+    "keywords": "yellow stripes rust powder cool wheat leaf disease",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Scout the field regularly, especially in cool weather, and record how fast the stripes spread.",
+      "For future planting, ask about rust-resistant varieties and manage volunteer wheat and grassy weeds."
+    ],
+    "topics": [
+      "stripe_rust"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D04",
+    "crop": "wheat",
+    "problem": "Wheat aphid",
+    "title": "Pest Warning Annual Report 2024–25",
+    "publisher": "Punjab Agriculture Department",
+    "url": "https://agripunjab.punjab.gov.pk/system/files/Annual%20Report%202024-25.pdf#page=7",
+    "date": "2025",
+    "page": 7,
+    "text": "Punjab surveillance identified aphids and wheat rust as important wheat threats. Field scouting and locally issued advisories are relevant to deciding the next steps.",
+    "keywords": "aphid insects sucking pest wheat infestation",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect multiple plants for aphids and note which field areas are affected.",
+      "Check current local pest surveillance and consult an agriculture officer."
+    ],
+    "topics": [
+      "aphid",
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D05",
+    "crop": "rice",
+    "problem": "Rice blast",
+    "title": "Blast (leaf and collar)",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/blast-leaf-collar",
+    "date": "not stated",
+    "page": null,
+    "text": "Blast lesions can be pointed or spindle-shaped with pale centers and darker edges. Brown spot may resemble blast, so compare lesion shape. Ask the local agriculture office about resistant varieties and avoid excessive nitrogen.",
+    "keywords": "blast diamond spindle spots gray centre leaf brown disease lesions",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare pointed, spindle-shaped lesions with round brown spots.",
+      "Avoid excessive nitrogen; ask the local agriculture office about suitable split applications and resistant varieties."
+    ],
+    "topics": [
+      "blast"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D06",
+    "crop": "rice",
+    "problem": "Bacterial blight",
+    "title": "Breeding for disease resistance in rice: Bacterial blight",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/ricebreedingcourse/Breeding_for_disease_resistance_Blight.htm",
+    "date": "not stated",
+    "page": null,
+    "text": "Bacterial blight affects rice foliage and reduces the green leaf area. Resistant varieties are an important prevention strategy, but local pathogen populations vary. Seek local diagnosis for suspected blight.",
+    "keywords": "bacterial blight leaves wilt yellow disease rice",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check whether leaf damage is spreading across the field.",
+      "Seek local identification and ask about locally resistant rice varieties."
+    ],
+    "topics": [
+      "blight"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D07",
+    "crop": "rice",
+    "problem": "Rice diseases",
+    "title": "Diseases",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases/diseases",
+    "date": "not stated",
+    "page": null,
+    "text": "Many rice diseases have bacterial, fungal or viral causes. Resistant varieties can be useful, and the rice disease identification resources can help a specialist distinguish likely causes.",
+    "keywords": "sheath blight brown spot false smut tungro rice fungal disease",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Record the shape, colour and location of leaf symptoms.",
+      "Have a rice specialist compare your symptoms with documented rice diseases."
+    ],
+    "topics": [
+      "disease"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D08",
+    "crop": "rice",
+    "problem": "Rice insect pests",
+    "title": "Pest Warning Annual Report 2024–25: Rice",
+    "publisher": "Punjab Agriculture Department",
+    "url": "https://agripunjab.punjab.gov.pk/system/files/Annual%20Report%202024-25.pdf#page=13",
+    "date": "2025",
+    "page": 13,
+    "text": "Punjab rice surveillance tracked stem borers, leaf rollers and plant hoppers. Compare observations from affected and unaffected plants and consult current local pest alerts.",
+    "keywords": "borer leaf roller leaf folder hopper planthopper brown pest whitehead deadheart insect",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare affected and healthy plants for stem, leaf and hopper damage.",
+      "Consult current local pest alerts before deciding on control."
+    ],
+    "topics": [
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D09",
+    "crop": "cotton",
+    "problem": "Whitefly",
+    "title": "Silverleaf Whitefly",
+    "publisher": "UC Statewide Integrated Pest Management Program",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/sweetpotato-whitefly-silverleaf-whitefly/",
+    "date": "not stated",
+    "page": null,
+    "text": "Whiteflies feed by sucking plant sap; heavy populations can stunt plants and leave sticky honeydew on leaves or fiber. Monitor plants and consider integrated pest management with local guidance.",
+    "keywords": "whitefly whiteflies sticky honeydew sucking insect leaves stunting",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check the undersides of leaves and field edges for whiteflies and sticky honeydew.",
+      "Monitor beneficial insects and avoid unnecessary spraying that could disrupt natural enemies.",
+      "Ask the local extension officer whether pest numbers justify intervention."
+    ],
+    "topics": [
+      "whitefly",
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D10",
+    "crop": "cotton",
+    "problem": "Cotton aphid",
+    "title": "Cotton Aphid",
+    "publisher": "UC Statewide Integrated Pest Management Program",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/cotton-aphid/",
+    "date": "not stated",
+    "page": null,
+    "text": "Cotton aphids may be pale green to dark and occur at several crop stages. Small populations need not harm the plant. Check for insects and their natural enemies before deciding on action.",
+    "keywords": "aphids aphid tiny sucking green black insects leaves honeydew",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect foliage for groups of aphids and check for natural enemies.",
+      "Monitor whether the population grows before considering treatment."
+    ],
+    "topics": [
+      "aphid",
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D11",
+    "crop": "cotton",
+    "problem": "Thrips",
+    "title": "Thrips",
+    "publisher": "UC Statewide Integrated Pest Management Program",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/thrips/",
+    "date": "not stated",
+    "page": null,
+    "text": "Thrips are small slender insects. Seedling leaf deformation may follow feeding. Plants may recover, so inspect growing points and monitor growth rather than assuming immediate treatment is needed.",
+    "keywords": "thrips distorted curled deformed leaves seedlings small insect",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect seedling growing points and damaged leaves for slender insects.",
+      "Monitor new growth; some plants recover without treatment."
+    ],
+    "topics": [
+      "thrips",
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D12",
+    "crop": "cotton",
+    "problem": "Pink bollworm",
+    "title": "Pink Bollworm",
+    "publisher": "UC Statewide Integrated Pest Management Program",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/pink-bollworm/",
+    "date": "not stated",
+    "page": null,
+    "text": "Pink bollworm larvae damage buds and bolls. Inspect damaged fruiting structures and arrange local identification; hidden larvae can make visual diagnosis difficult.",
+    "keywords": "pink bollworm larva larvae worm bolls squares buds holes pest",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect buds and bolls for damage and possible hidden larvae.",
+      "Ask a local specialist to identify the pest before choosing a control measure."
+    ],
+    "topics": [
+      "bollworm",
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D13",
+    "crop": "cotton",
+    "problem": "Cotton insect pests",
+    "title": "Monitoring Spider Mites, Aphids, and Thrips (Seedling Cotton)",
+    "publisher": "UC Statewide Integrated Pest Management Program",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/monitoring-spider-mites-aphids-and-thrips-seedling-cotton/",
+    "date": "2013-05",
+    "page": null,
+    "text": "Regularly examine randomly selected seedling leaves with magnification, including different parts of a field. Note insects and leaf damage together.",
+    "keywords": "spider mites aphids thrips insects monitoring seedlings leaf",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Examine randomly chosen leaves from different parts of the field with a magnifier.",
+      "Record visible insects and damage together."
+    ],
+    "topics": [
+      "pest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D14",
+    "crop": "cotton",
+    "problem": "Cotton diseases",
+    "title": "Pest Warning Annual Report 2024–25: Cotton",
+    "publisher": "Punjab Agriculture Department",
+    "url": "https://agripunjab.punjab.gov.pk/system/files/Annual%20Report%202024-25.pdf#page=10",
+    "date": "2025",
+    "page": 10,
+    "text": "Punjab cotton surveillance recorded sucking pests and bollworms as well as leaf curl virus and wilting disease. Ask a local extension officer to distinguish diseases from insect damage.",
+    "keywords": "leaf curl virus wilt wilting disease cotton jassid mealybug",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare leaf curling and wilting on affected and healthy plants.",
+      "Seek an extension officer’s assessment to distinguish insect damage from disease."
+    ],
+    "topics": [
+      "curl",
+      "wilt",
+      "disease"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D15",
+    "crop": "wheat",
+    "problem": "Possible nitrogen deficiency",
+    "title": "Yellow wheat",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/yellow-wheat",
+    "date": "not stated",
+    "page": null,
+    "text": "Yellowing in wheat can have multiple causes, including nitrogen shortage, saturated soil, injury and disease. Nitrogen deficiency commonly begins on older leaves, from the tip. Inspect the distribution and seek soil or tissue testing.",
+    "keywords": "yellow leaves pale yellowing older tips nutrient nitrogen deficiency fertilizer stunted lower leaves older leaves yellow tips lower leaves yellow nitrogen deficiency wheat",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check whether older leaves turn yellow from the tip and whether soil is waterlogged.",
+      "Arrange soil or tissue testing before adding fertilizer."
+    ],
+    "topics": [
+      "nitrogen",
+      "nutrient"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D16",
+    "crop": "cotton",
+    "problem": "Possible nutrient deficiency",
+    "title": "Cotton agronomy: fertilizer management",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://www.ccri.gov.pk/agronomy.html",
+    "date": "not stated",
+    "page": null,
+    "text": "Cotton nutrient decisions should be based on soil analysis. Nitrogen shortage can be associated with light green lower leaves and slow growth. Take soil test results to a local specialist for a crop-stage-specific plan.",
+    "keywords": "nutrient nitrogen phosphorus potassium fertilizer deficiency pale yellow stunted soil testing",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check older lower leaves for pale colour and note slow growth.",
+      "Get a soil test and ask for a crop-stage-specific nutrient plan."
+    ],
+    "topics": [
+      "nitrogen",
+      "nutrient"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D17",
+    "crop": "rice",
+    "problem": "Possible nitrogen deficiency",
+    "title": "Leaf Colour Chart (LCC)",
+    "publisher": "Bangladesh Rice Research Institute (IRRI method)",
+    "url": "https://knowledgebank-brri.org/how-to-use-lcc.php",
+    "date": "not stated",
+    "page": null,
+    "text": "Compare several healthy, representative rice plants using a leaf colour chart in consistent shade. The average colour reading can help assess nitrogen status. Ask a local adviser to interpret readings for the variety and crop stage.",
+    "keywords": "leaf color colour chart nitrogen fertilizer nutrient pale yellow deficiency",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare representative rice leaves using a leaf colour chart in consistent shade.",
+      "Ask a local adviser to interpret readings for your variety and crop stage."
+    ],
+    "topics": [
+      "nitrogen",
+      "nutrient"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D18",
+    "crop": "rice",
+    "problem": "Irrigation management",
+    "title": "Healthy Soils, Healthy Rice",
+    "publisher": "International Rice Research Institute",
+    "url": "https://ricetoday.irri.org/healthy-soils-healthy-rice/",
+    "date": "not stated",
+    "page": null,
+    "text": "Alternate wetting and drying is a practice for some irrigated rice systems that can save water. Timing depends on soil, crop stage and weather. Consult a local rice specialist before changing irrigation schedules.",
+    "keywords": "water irrigation watering flooded wet dry drought field moisture management",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check soil moisture, crop stage and weather before changing irrigation.",
+      "Ask a rice specialist whether alternate wetting and drying is suitable for your field."
+    ],
+    "topics": [
+      "water"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D19",
+    "crop": "rice",
+    "problem": "Brown spot",
+    "title": "Brown spot",
+    "publisher": "IRRI Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot",
+    "date": null,
+    "page": null,
+    "text": "Brown spot of rice can produce round or oval brown lesions with grey or light centres. It is often associated with less fertile soil and may be confused with blast.",
+    "keywords": "rice paddy brown spot round circular oval spots brown lesions nutrient deficient",
+    "actions": [
+      "Compare round or oval spots with the pointed shape typical of leaf blast.",
+      "Check soil fertility and seek a soil-test-based nutrient plan.",
+      "Use healthy seed and locally suitable resistant varieties for future planting."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "topics": [
+      "brown_spot"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D20",
+    "crop": "cotton",
+    "problem": "Irrigation management",
+    "title": "Agronomy",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton water requirements vary with growing area, soil moisture and growth stage. Flowering and fruiting require attention to water management. Furrow irrigation is used in appropriate field layouts.",
+    "keywords": "cotton irrigation water watering dry soil drought flowering fruiting schedule",
+    "actions": [
+      "Check soil moisture and the current growth stage before irrigating.",
+      "Ask a local cotton adviser about the appropriate irrigation method and schedule for your soil and area."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "topics": [
+      "water"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D21",
+    "crop": "cotton",
+    "problem": "Weed management",
+    "title": "Pakistan Cotton Grower, April–June 2019",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/cotton%20grower/PCG%20Apr-Jun-19.pdf#page=6",
+    "date": null,
+    "page": null,
+    "text": "Weeds compete with cotton for resources. Cultural and mechanical methods such as suitable manual weeding and controlling weeds before seed set can help reduce weed pressure.",
+    "keywords": "cotton weed weeds grass unwanted plants weeding weed control",
+    "actions": [
+      "Identify the weeds and remove them before seed set where practical.",
+      "Choose manual or mechanical weeding suitable for the crop stage and field layout.",
+      "Manage weeds around field channels and borders."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "topics": [
+      "weeds"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D22",
+    "crop": "wheat",
+    "problem": "Yellow patches and leaf yellowing",
+    "title": "Potential causes of yellowing during the tillering stage of wheat",
+    "publisher": "Texas A&M AgriLife Extension",
+    "url": "https://texaslocalproduce.tamu.edu/files/2018/07/Potential-Causes-of-Yellowing-During-the-Tillering-Stage-of-Wheat-in-Texas.pdf",
+    "date": null,
+    "page": null,
+    "text": "Yellow patches or pale leaves can result from nutrient deficiency, root or moisture stress, weather injury, insects, herbicide injury or disease. Patchy rather than uniform yellowing helps narrow the causes. Nitrogen shortage normally begins at older leaf tips; symptoms on both new and old leaves need broader investigation.",
+    "keywords": "yellow patches leaves chlorosis yellowing pale yellow leaf both old and new leaves flat spots mottled mosaic soil normal yellow tips sick wheat field uneven yellow leaves",
+    "topics": [
+      "yellowing",
+      "growth"
+    ],
+    "role": "triage",
+    "actions": [
+      "Check several yellow patches. If marks are flat or mottled instead of raised and powdery, do not assume stripe rust. Compare affected plants with healthy ones and check leaf tips and roots.",
+      "Compare soil moisture around damaged and healthy roots. Review recent irrigation, fertilizer, weather and herbicide use; correct obvious drainage or moisture problems with locally suitable irrigation.",
+      "If older leaves are uniformly yellow from the tips, arrange a nutrient test; if new and old leaves have irregular marks, take whole plants or leaf samples to the agriculture extension office to distinguish disease from nutrition.",
+      "Do not apply extra fertilizer or fungicide solely because leaves are yellow; choose a treatment after checking the cause."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D23",
+    "crop": "wheat",
+    "problem": "Mottled leaves or wheat virus-like symptoms",
+    "title": "Why is my wheat turning yellow?",
+    "publisher": "Purdue University Extension",
+    "url": "https://extension.purdue.edu/news/fieldcroppathology/2019/04/field-crop-disease-update-2019-why-is-my-wheat-turing-yellow.html",
+    "date": null,
+    "page": null,
+    "text": "Uneven yellow areas, mottled green-and-yellow leaves and stunted plants may indicate a virus, but soil pH, fertility and field conditions can cause similar patterns. Laboratory testing is needed to distinguish viral infection from these other causes.",
+    "keywords": "yellow patches mottled mosaic blotches green yellow stunted plants uneven field viral disease leaf patches old new leaves",
+    "topics": [
+      "yellowing",
+      "mosaic",
+      "growth"
+    ],
+    "role": "support",
+    "actions": [
+      "Look for a mottled green-and-yellow pattern, fewer tillers, or stunted patches. Note whether damage is along field edges or in low spots.",
+      "If virus-like mottling is present, send whole plants for identification. Do not assume a fungicide will correct a virus; use the diagnosis to plan management."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D24",
+    "crop": "rice",
+    "problem": "Slow growth or poor establishment",
+    "title": "Nitrogen deficiency in rice",
+    "publisher": "IRRI and Odisha Rice Based Cropping Systems Knowledge Bank",
+    "url": "https://rkb-odisha.in/wp-content/uploads/2024/09/nitrogen-deficiency-english.pdf",
+    "date": null,
+    "page": null,
+    "text": "Slow or stunted rice growth can be associated with poor nutrient uptake, low nitrogen, unsuitable plant density or competition from weeds. Nitrogen deficiency often makes older leaves pale and reduces tiller formation; slow growth with green leaves needs additional investigation. Good water control, weed removal and stage-appropriate nutrient management help establish healthy crops.",
+    "keywords": "rice paddy growth slow poor growth rate small height short stunted weak plants not growing delayed low tillering poor establishment yellow light green",
+    "topics": [
+      "growth",
+      "yellowing"
+    ],
+    "role": "triage",
+    "actions": [
+      "Compare the height and number of tillers of rice plants of the same age. If older leaves are pale yellow, investigate nitrogen deficiency with a leaf colour chart or soil and plant testing.",
+      "If weeds are crowding young rice, remove small weeds safely where practical; check that irrigation water is distributed evenly across the field.",
+      "Review when fertilizer was applied and ask a local rice adviser for a split nutrient plan suited to the planting method, variety and crop stage. Do not add extra fertilizer based on height alone."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D25",
+    "crop": "rice",
+    "problem": "Possible zinc deficiency",
+    "title": "Zinc deficiency in rice",
+    "publisher": "IRRI and Odisha Rice Based Cropping Systems Knowledge Bank",
+    "url": "https://rkb-odisha.in/wp-content/uploads/2024/09/zinc-deficiency-english.pdf",
+    "date": null,
+    "page": null,
+    "text": "Zinc deficiency can slow rice growth, particularly in newly established flooded fields. Plants may be uneven and develop dusty brown marks or pale midribs. Other nutrient problems and viral diseases can look similar.",
+    "keywords": "zinc zn deficiency khaira rice slow growth stunted brown dusty spots upper leaves uneven patches seedlings transplant tiller pale midrib",
+    "topics": [
+      "zinc",
+      "growth"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect the younger leaves for pale midribs or dusty brown areas and compare affected and healthy hills.",
+      "Check whether symptoms started soon after transplanting and have soil and plant samples tested for zinc before choosing a correction.",
+      "Review water quality and drainage with a local rice specialist."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D26",
+    "crop": "rice",
+    "problem": "Weed competition and poor growth",
+    "title": "Weed control in rice",
+    "publisher": "IRRI Rice Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/ericeproduction/PDF_%26_Docs/Weed_control.pdf#page=6",
+    "date": null,
+    "page": null,
+    "text": "Weeds compete with young rice for light, water and nutrients, restricting crop growth. Good crop establishment and timely weed control help rice compete. Water management must match the establishment method and field conditions.",
+    "keywords": "rice weeds grass weed competition slow growth small rice plants direct seeded weeding early establishment poor growth",
+    "topics": [
+      "weeds",
+      "growth"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect the spaces between rice plants for grasses, sedges and broadleaf weeds. Identify the weeds before choosing control.",
+      "Where appropriate, remove small weeds manually or mechanically without damaging the rice.",
+      "Check field leveling and water distribution; ask about a suitable weed plan for your planting method and crop stage."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D27",
+    "crop": "rice",
+    "problem": "Possible salt or water stress",
+    "title": "Rice Pocket Guide: Management of saline soils",
+    "publisher": "University of Arkansas Cooperative Extension Service",
+    "url": "https://www.uaex.uada.edu/farm-ranch/crops-commercial-horticulture/rice/MP533%20Rice%20Pocket%20Guide%20-%202015.pdf#page=66",
+    "date": null,
+    "page": null,
+    "text": "Salinity can reduce early rice establishment and stunt plants. Tip damage, rolled leaves and yellowing may accompany stress. Poor areas can follow low spots or uneven salt accumulation. Test water and soil rather than judging salinity from leaf colour alone.",
+    "keywords": "rice salt salinity saline salty water stunted growth seedling short rolled tips yellow young leaves patchy weak",
+    "topics": [
+      "salinity",
+      "growth",
+      "water"
+    ],
+    "role": "specific",
+    "actions": [
+      "Compare growth around low spots and irrigation entry points; note leaf-tip damage or rolling.",
+      "Test irrigation water and soil for salinity and discuss drainage and suitable management with a local adviser."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D28",
+    "crop": "wheat",
+    "problem": "Weed management",
+    "title": "Production technology of wheat in rainfed areas: Weeding",
+    "publisher": "Punjab Agriculture Department, Pakistan",
+    "url": "https://merizameen.agripunjab.gov.pk/production-technology-of-wheat-in-rainfed-areas-of-punjab/weeding",
+    "date": null,
+    "page": null,
+    "text": "Weeds compete with wheat and can reduce production. In appropriate fields, manual hoeing and suitable cultivation can help control early weeds. Management depends on wheat stage and field conditions.",
+    "keywords": "wheat weed weeds grass unwanted plants weed control hoeing khurpa kasola broadleaf narrow leaves",
+    "topics": [
+      "weeds"
+    ],
+    "role": "specific",
+    "actions": [
+      "Identify the weeds and check their abundance and growth stage.",
+      "Consider manual removal or suitable hoeing where it will not injure the wheat crop.",
+      "Ask the Punjab agriculture extension service for the best strategy for your local conditions and weed species."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D29",
+    "crop": "cotton",
+    "problem": "Slow growth or poor establishment",
+    "title": "Agronomy Section",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton growth is influenced by root-zone drainage, available water, soil fertility and competition from weeds. Moisture requirements vary by growth stage; alkaline soils and low organic matter can also affect nutrient availability.",
+    "keywords": "cotton slow growth short stunted seedlings plants weak yellow pale poor development low growth small plants roots soil fertility",
+    "topics": [
+      "growth",
+      "yellowing"
+    ],
+    "role": "triage",
+    "actions": [
+      "Compare weak plants with healthy plants of the same age. Check for weeds, soil moisture and compacted or poorly drained areas.",
+      "Inspect roots and leaf colour; review past fertilizer and irrigation timing.",
+      "Arrange a soil test and ask about nutrient and water needs for the crop stage before changing inputs."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D30",
+    "crop": "wheat",
+    "problem": "Wheat planting and variety choice",
+    "title": "Wheat Research Institute varieties",
+    "publisher": "Punjab Agriculture Department, Pakistan",
+    "url": "https://agripunjab.gov.pk/node/9618",
+    "date": null,
+    "page": null,
+    "text": "Wheat varieties differ in maturity, disease resistance and adaptation to irrigated or rainfed conditions. The appropriate variety and planting window depend on location and production system.",
+    "keywords": "wheat seed seeds variety sowing planting season date time cultivation best variety certified germination planting",
+    "topics": [
+      "planting"
+    ],
+    "role": "specific",
+    "actions": [
+      "Choose a certified, locally recommended seed variety and check whether it is suitable for irrigated or rainfed conditions.",
+      "Ask the local wheat extension officer for the current sowing window and seed rate for your district and variety."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D31",
+    "crop": "wheat",
+    "problem": "Water and root-zone stress",
+    "title": "Early season yellowing of wheat and barley",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/yellow-wheat",
+    "date": null,
+    "page": null,
+    "text": "Excess water can cause temporary wheat yellowing by reducing oxygen in the root zone and limiting nitrogen uptake. Other causes include nutrient shortages, leaf diseases and herbicide injury. Moisture management depends on soil and weather.",
+    "keywords": "wheat irrigation watering flooded waterlogging dry soil root oxygen yellow leaves excess water drainage rainfall moisture",
+    "topics": [
+      "water",
+      "growth"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check moisture below the surface and compare low-lying plants with plants in better-drained areas.",
+      "Where soil is saturated, improve drainage and avoid further irrigation until local conditions warrant it.",
+      "Seek a local crop-stage irrigation and nutrient plan rather than applying fertilizer on colour alone."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D32",
+    "crop": "rice",
+    "problem": "Rice planting and establishment",
+    "title": "Weed suppression through plant competition",
+    "publisher": "IRRI Rice Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/ericeproduction/PDF_%26_Docs/Weed_control.pdf#page=6",
+    "date": null,
+    "page": null,
+    "text": "Rice establishment influences crop competition with weeds. Transplanting healthy seedlings in rows can make weeding easier, while direct-seeded rice requires different weed and water management. Field conditions affect the appropriate planting method.",
+    "keywords": "rice paddy sowing seeding transplant seed seedlings planting spacing rows establishment how to grow crop planting method",
+    "topics": [
+      "planting"
+    ],
+    "role": "specific",
+    "actions": [
+      "Choose suitable seed and establishment method for your water supply and local variety.",
+      "Check seedling health and avoid transplanting weeds alongside rice.",
+      "Ask the local rice adviser for stage-appropriate spacing, sowing or transplanting dates and water management guidance."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D33",
+    "crop": "cotton",
+    "problem": "Cotton planting and establishment",
+    "title": "Agronomy Section: pre-sowing practices",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton needs an appropriate seedbed, soil drainage and crop-stage moisture. Soil type, local weather and the selected variety influence planting and nutrient management.",
+    "keywords": "cotton sowing planting seeds seed variety germination preparation seedbed planting time spacing season",
+    "topics": [
+      "planting"
+    ],
+    "role": "specific",
+    "actions": [
+      "Select a locally recommended variety and use healthy seed.",
+      "Prepare a suitable seedbed and review soil fertility and drainage before sowing.",
+      "Ask the local cotton extension office for the recommended planting window and spacing for your location and variety."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D34",
+    "crop": "wheat",
+    "problem": "Nutrient deficiency symptoms",
+    "title": "Early season yellowing in small grains",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://blog-crop-news.extension.umn.edu/2019/06/early-season-yellowing-in-small-grains.html",
+    "date": null,
+    "page": null,
+    "text": "Nitrogen deficiency usually begins on older leaf tips, while sulfur deficiency tends to affect newer leaves. Several nutrient, disease and environmental disorders can look similar, so symptom pattern and testing matter.",
+    "keywords": "wheat fertilizer nutrient deficiency nitrogen urea sulfur sulphur yellow newer young older leaves slow growth pale fertilizer management",
+    "topics": [
+      "nutrient",
+      "nitrogen"
+    ],
+    "role": "specific",
+    "actions": [
+      "Compare older and younger leaves to see where yellowing begins.",
+      "Check recent fertilizer use and moisture, then arrange a soil or tissue test to identify the limiting nutrient.",
+      "Follow local soil-test-based recommendations for fertilizer type and timing instead of applying a guessed amount."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D35",
+    "crop": "rice",
+    "problem": "Nutrient deficiency symptoms",
+    "title": "Nitrogen deficiency in rice",
+    "publisher": "IRRI and Odisha Rice Based Cropping Systems Knowledge Bank",
+    "url": "https://rkb-odisha.in/wp-content/uploads/2024/09/nitrogen-deficiency-english.pdf",
+    "date": null,
+    "page": null,
+    "text": "Nitrogen shortage in rice can cause pale older leaves, reduced growth and fewer tillers, but other deficiencies can produce similar symptoms. Proper fertilizer timing, plant density and water control all influence nutrient uptake.",
+    "keywords": "rice fertilizer nutrient nitrogen urea deficiency yellowing pale leaves older lower nitrogen fertilizer dose timing growth",
+    "topics": [
+      "nutrient",
+      "nitrogen"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check older leaves for pale colour and reduced tillering.",
+      "Review previous fertilizer applications and planting method; use a leaf colour chart or soil and tissue testing with local guidance.",
+      "Ask an adviser to adjust fertilizer timing and quantity to the variety and stage; avoid a guessed dose."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D36",
+    "crop": "wheat",
+    "problem": "Harvest readiness",
+    "title": "Timing Wheat Harvest for Top Quality",
+    "publisher": "NC State Extension",
+    "url": "https://smallgrains.ces.ncsu.edu/news/timing-wheat-harvest-for-top-quality/",
+    "date": null,
+    "page": null,
+    "text": "Wheat harvest timing depends on maturity, grain moisture, weather and drying equipment. Mature wheat generally has dry golden straw and hard kernels; harvesting too late exposes it to weather loss.",
+    "keywords": "wheat harvest cutting thresh grain mature ripe golden straw hard kernel when harvest combine",
+    "topics": [
+      "harvest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check several heads for firm, fully developed grain and dry straw. Use a grain moisture meter if available.",
+      "Plan harvest and drying around local weather; avoid leaving mature grain exposed to rain.",
+      "Confirm the appropriate moisture for your harvesting and drying method with your local adviser."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D37",
+    "crop": "wheat",
+    "problem": "Drying and grain storage",
+    "title": "Storing wheat and barley",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/storing-wheat-and-barley",
+    "date": null,
+    "page": null,
+    "text": "Dry grain, clean containers, temperature and insect monitoring reduce storage loss. For long storage, moisture should be about 13% or lower, with an appropriate storage system.",
+    "keywords": "wheat grain store storage warehouse bags drying damp mould mold grain insects moisture after harvest",
+    "topics": [
+      "storage"
+    ],
+    "role": "specific",
+    "actions": [
+      "Clean the storage space and grain handling equipment before filling.",
+      "Measure grain moisture; dry and cool grain appropriately before storage.",
+      "Inspect stored grain for moisture, heating or insects regularly; keep it protected from rain and rodents."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D38",
+    "crop": "rice",
+    "problem": "Harvest readiness",
+    "title": "Handle rice with care",
+    "publisher": "Philippine Rice Research Institute",
+    "url": "https://www.philrice.gov.ph/handle-rice-with-care/",
+    "date": null,
+    "page": null,
+    "text": "For commercial rice, a common harvest indicator is when roughly 80–85% of grains in panicles are ripe. Seed-production targets and harvest conditions may differ. Harvest delays can cause shattering.",
+    "keywords": "rice harvest harvesting cut ripe paddy maturity panicles golden grain thresh when harvest",
+    "topics": [
+      "harvest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect panicles in different field areas to assess the proportion of ripe grains.",
+      "Use a moisture meter and coordinate harvesting, threshing and drying with local conditions.",
+      "Do not wait for every commercial grain to ripen if mature grains are already shattering."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D39",
+    "crop": "rice",
+    "problem": "Drying and grain storage",
+    "title": "Pests and diseases: properly store grain",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+    "date": null,
+    "page": null,
+    "text": "Properly dried, clean paddy keeps better than damp grain. Storage should exclude water, insects and rodents. IRRI guidance recommends grain moisture below approximately 13–14% depending on use and storage conditions.",
+    "keywords": "rice paddy store storage drying moisture bags mould insects warehouse post harvest grain",
+    "topics": [
+      "storage"
+    ],
+    "role": "specific",
+    "actions": [
+      "Dry grain to a locally recommended safe moisture level and check with a meter.",
+      "Clean out chaff and broken grain, and keep new grain separate from infested older grain.",
+      "Store bags off the floor in a dry, protected area and inspect regularly."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D40",
+    "crop": "cotton",
+    "problem": "Cotton picking and maturity",
+    "title": "Agronomy: harvest and post-harvest",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton should be picked from mature, open, dry bolls. Wet or premature picking and mixing trash with lint reduce quality.",
+    "keywords": "cotton pick picking cotton harvest open bolls ripe maturity lint cutting hand picking",
+    "topics": [
+      "harvest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Wait for adequately opened mature bolls and allow dew or rain to dry first.",
+      "Pick clean cotton separately from stained, damaged or wet cotton; avoid leaves, twigs and other contaminants.",
+      "Keep cotton varieties separate and label lots before transport."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D41",
+    "crop": "cotton",
+    "problem": "Cotton storage and lint quality",
+    "title": "Agronomy: storage",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Seed cotton quality depends on dry, clean and ventilated storage. Mixing varieties, wet cotton or foreign materials can degrade the product.",
+    "keywords": "cotton store storage seed cotton lint damp wet bag warehouse after picking drying",
+    "topics": [
+      "storage"
+    ],
+    "role": "specific",
+    "actions": [
+      "Dry picked cotton appropriately before storage.",
+      "Keep cotton away from damp ground, rain and contaminants; use a clean ventilated storage area.",
+      "Keep different varieties and damaged lots separate."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D42",
+    "crop": "wheat",
+    "problem": "Loose smut symptoms",
+    "title": "Wheat Diseases Identification Pocket Guide",
+    "publisher": "South Dakota State University Extension",
+    "url": "https://extension.sdstate.edu/sites/default/files/2018-12/03-2000-2018.pdf#page=14",
+    "date": null,
+    "page": null,
+    "text": "Loose smut can replace wheat kernels with black powdery spores. The disease can be carried inside seed and infect plants at flowering.",
+    "keywords": "wheat smut black heads black powder ears spikes grains black dusty smutted head",
+    "topics": [
+      "smut"
+    ],
+    "role": "specific",
+    "actions": [
+      "Compare affected heads with healthy heads and seek local identification.",
+      "Do not retain seed from suspect infected lots without expert evaluation.",
+      "Use clean certified seed and suitable resistant varieties next season."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D43",
+    "crop": "wheat",
+    "problem": "Tan spot symptoms",
+    "title": "Scout for Tan Spot in Winter Wheat",
+    "publisher": "South Dakota State University Extension",
+    "url": "https://extension.sdstate.edu/scout-tan-spot-winter-wheat",
+    "date": null,
+    "page": null,
+    "text": "Tan spot lesions often start on lower wheat leaves and have brown centres surrounded by yellow halos. The pathogen can survive on wheat residue.",
+    "keywords": "wheat brown spots yellow halo brown centre tan spot lower leaves blotch brown marks",
+    "topics": [
+      "tan_spot"
+    ],
+    "role": "specific",
+    "actions": [
+      "Examine whether brown lesions have yellow borders and start on lower leaves.",
+      "Scout multiple field areas; seek confirmation before applying fungicide.",
+      "Plan rotation and residue management with local guidance in fields with a recurring problem."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D44",
+    "crop": "wheat",
+    "problem": "Powdery mildew symptoms",
+    "title": "Diagnosing Early Diseases in Winter Wheat",
+    "publisher": "South Dakota State University Extension",
+    "url": "https://extension.sdstate.edu/diagnosing-early-diseases-winter-wheat",
+    "date": null,
+    "page": null,
+    "text": "Powdery mildew can produce white or gray powdery growth on leaves, particularly in dense moist wheat canopies. Symptoms can begin low in the canopy.",
+    "keywords": "wheat powder white powder flour dusty coating mildew gray white fungus leaves",
+    "topics": [
+      "mildew"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect lower leaves for white or gray fungal growth instead of raised orange rust pustules.",
+      "Check whether a dense canopy and prolonged leaf wetness are present.",
+      "Monitor spread and confirm the issue with the local agriculture service before treatment."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D45",
+    "crop": "rice",
+    "problem": "Sheath blight symptoms",
+    "title": "Sheath blight",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/sheath-blight",
+    "date": null,
+    "page": null,
+    "text": "Sheath blight begins with oval or irregular gray-green lesions on leaf sheaths near the soil or water surface. Humid dense canopies and excessive nitrogen can favor development.",
+    "keywords": "rice sheath blight sheath leaf stem near water level gray green spots lesions brown edge disease",
+    "topics": [
+      "sheath_blight"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check leaf sheaths close to the waterline for gray-green oval lesions.",
+      "Compare infected and healthy hills and monitor spread to upper leaves.",
+      "Avoid excessive nitrogen and review crop density, weed control and water management with an adviser."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D46",
+    "crop": "rice",
+    "problem": "Stem borer symptoms",
+    "title": "Safeguarding plant health for sustainable rice",
+    "publisher": "International Rice Research Institute",
+    "url": "https://ricetoday.irri.org/wp-content/uploads/2025/05/Safeguarding-Plant-Health-for-Sustainable-Rice-V2.pdf#page=6",
+    "date": null,
+    "page": null,
+    "text": "Stem borer larvae feed inside stems, which may dry the central shoot in young rice. Similar damage can have other causes; inspect the stem for feeding evidence.",
+    "keywords": "rice stem borer stemborer dead heart deadheart white head whitehead middle shoot dries central tiller bored holes stem larvae",
+    "topics": [
+      "stem_borer",
+      "pest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Examine affected central shoots and stems for holes or larvae, comparing healthy plants.",
+      "Scout several spots in the field and record the crop stage and affected area.",
+      "Ask an extension worker to identify the pest and decide whether control is justified."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D47",
+    "crop": "rice",
+    "problem": "Brown planthopper symptoms",
+    "title": "Safeguarding plant health for sustainable rice",
+    "publisher": "International Rice Research Institute",
+    "url": "https://ricetoday.irri.org/wp-content/uploads/2025/05/Safeguarding-Plant-Health-for-Sustainable-Rice-V2.pdf#page=6",
+    "date": null,
+    "page": null,
+    "text": "Brown planthopper feeding can cause orange-yellow leaves and dry patches known as hopperburn. Dense stands and excess nitrogen may favor these pests.",
+    "keywords": "rice brown planthopper planthopper hopper burn hopperburn brown insects base stem dry burnt patches rice",
+    "topics": [
+      "planthopper",
+      "pest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Look for small hoppers near the base of plants in affected areas.",
+      "Avoid excessive nitrogen and unnecessary broad insecticide spraying; preserve beneficial insects.",
+      "Confirm the pest and discuss locally appropriate action based on scouting."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D48",
+    "crop": "rice",
+    "problem": "Rice pest prevention",
+    "title": "Pests and diseases",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+    "date": null,
+    "page": null,
+    "text": "Good crop establishment, healthy seed and regular field inspection help manage pests. Early crop damage may recover; avoid unnecessary pesticide use and identify the cause before intervention.",
+    "keywords": "rice pest insect worm leaf folder leaffolder holes eaten leaves cut seedling insects unknown bugs insect damage",
+    "topics": [
+      "pest",
+      "disease"
+    ],
+    "role": "triage",
+    "actions": [
+      "Scout several areas and look on stems, leaf undersides and damaged leaves for insects or feeding signs.",
+      "Compare damage with healthy plants and check whether it is increasing.",
+      "Use local pest identification and management recommendations instead of spraying blindly."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D49",
+    "crop": "cotton",
+    "problem": "Cotton leaf curl symptoms",
+    "title": "Cotton Leaf Curl",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/pathology.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton leaf curl virus can cause curling, thickened veins and tissue outgrowths beneath leaves. Whiteflies transmit the virus, and some pest or stress symptoms can resemble it.",
+    "keywords": "cotton leaf curl virus clcv twisted curled thick veins leaf cups whiteflies veins underside",
+    "topics": [
+      "curl"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect leaf undersides for thick veins or small outgrowths and check for whiteflies.",
+      "Record affected plants and seek confirmation; established virus infection cannot be identified from curling alone.",
+      "Use local integrated whitefly and resistant-variety advice; manage volunteer cotton and host plants appropriately."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D50",
+    "crop": "cotton",
+    "problem": "Jassid (leafhopper) symptoms",
+    "title": "Entomology: symptoms of cotton pest damage",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/ento.html",
+    "date": null,
+    "page": null,
+    "text": "Jassid feeding may cause downward curling, yellowing and browning at leaf margins, sometimes known as hopper burn. Young plants can be stunted.",
+    "keywords": "cotton jassid jassids leafhopper hopper burn hopperburn yellow leaf edges margins downward curl",
+    "topics": [
+      "jassid",
+      "pest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect lower leaf surfaces and edges for hoppers and characteristic margin injury.",
+      "Count insects on representative plants and note whether damage is spreading.",
+      "Consult the local cotton pest adviser for need-based integrated control."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D51",
+    "crop": "cotton",
+    "problem": "Mealybug symptoms",
+    "title": "Entomology: symptoms of cotton pest damage",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/ento.html",
+    "date": null,
+    "page": null,
+    "text": "Mealybugs remove sap and may cause leaf deformation, yellowing, reduced vigor and fruit drop. Look for colonies of cottony insects on plants.",
+    "keywords": "cotton mealybug mealy bug white cottony insects fluffy wooly clusters cotton pest yellow crinkled leaves",
+    "topics": [
+      "mealybug",
+      "pest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check stems, growing tips and leaf undersides for cottony insect colonies.",
+      "Record the spread, including field margins, and distinguish colonies from whiteflies.",
+      "Ask a local specialist for a suitable integrated management plan before spraying."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D52",
+    "crop": "cotton",
+    "problem": "Mite symptoms",
+    "title": "Entomology: symptoms of cotton pest damage",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/ento.html",
+    "date": null,
+    "page": null,
+    "text": "Mites can cause leaf bronzing, reddening or drying and fine webbing. Their very small size makes close inspection important.",
+    "keywords": "cotton mites spider mite webbing spider webs bronzing red leaves bronze dry leaf tiny insects",
+    "topics": [
+      "mites",
+      "pest"
+    ],
+    "role": "specific",
+    "actions": [
+      "Use a hand lens to check bronzed leaves for mites and fine webbing.",
+      "Scout surrounding plants and compare with healthy foliage.",
+      "Confirm identification and locally appropriate treatment decisions."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D53",
+    "crop": "cotton",
+    "problem": "Bud and boll shedding",
+    "title": "Entomology: symptoms of cotton pest damage",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/ento.html",
+    "date": null,
+    "page": null,
+    "text": "Boll-feeding larvae may damage developing squares and bolls and lead to shedding. Water or other plant stresses can also affect production, so shedding alone does not confirm a pest.",
+    "keywords": "cotton flower buds fall falling flowers shedding bolls dropped squares holes fruit drop yield boll damage",
+    "topics": [
+      "boll_drop"
+    ],
+    "role": "specific",
+    "actions": [
+      "Inspect fallen buds and bolls for holes, frass or larvae; examine retained bolls too.",
+      "Check field moisture and recent stress alongside insect damage.",
+      "Ask an extension specialist to distinguish pest injury from other reasons for shedding."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D54",
+    "crop": "cotton",
+    "problem": "Cotton root or wilting problem",
+    "title": "Pathology: cotton nematodes",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/pathology.html",
+    "date": null,
+    "page": null,
+    "text": "Root injury and some soil pests can cause stunting, yellowing and wilting. Galls, rotting roots or root lesions help the diagnostic process, but laboratory checks may be required.",
+    "keywords": "cotton wilt wilting dry dying plant root rot roots black galls soil nematode drooping leaf",
+    "topics": [
+      "wilt",
+      "root"
+    ],
+    "role": "specific",
+    "actions": [
+      "Dig out affected and healthy plants with roots intact and compare the roots and soil moisture.",
+      "Check for root discoloration or galls and whether symptoms cluster in field patches.",
+      "Send root and soil samples for diagnosis before applying a treatment."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D55",
+    "crop": "cotton",
+    "problem": "Seed germination and establishment",
+    "title": "Agronomy: germination and land preparation",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton establishment depends on seed viability, soil warmth and adequate moisture. Uneven seedbeds or unsuitable conditions can reduce emergence. A germination test checks seed quality.",
+    "keywords": "cotton seed germination not sprouting failed emergence poor stand gaps seedlings seed quality germinate",
+    "topics": [
+      "germination",
+      "seed"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check seed germination using a representative sample or obtain a seed test.",
+      "Compare seedbed moisture and soil condition in poor-emergence and healthy rows.",
+      "Check recommended seed depth and establishment practices with a local cotton adviser."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D56",
+    "crop": "wheat",
+    "problem": "Wheat yield and seed planning",
+    "title": "Wheat Research Institute services",
+    "publisher": "Punjab Agriculture Department, Pakistan",
+    "url": "https://agripunjab.gov.pk/wri-services",
+    "date": null,
+    "page": null,
+    "text": "Wheat production planning should use locally approved seed varieties and advice appropriate to farm conditions. Certified seed, timely sowing and balanced crop care support production.",
+    "keywords": "wheat low yield increase production yield improve harvest productivity seed choice certified seeds seed quality germination variety",
+    "topics": [
+      "yield",
+      "seed",
+      "germination"
+    ],
+    "role": "specific",
+    "actions": [
+      "Choose locally recommended certified seed and compare establishment with expected plant population.",
+      "Review sowing timing, weed pressure, irrigation and crop nutrition with an extension officer.",
+      "Use farm records of previous yield and field conditions to identify which constraint to address first."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D57",
+    "crop": "rice",
+    "problem": "Rice yield and crop planning",
+    "title": "Pests and diseases",
+    "publisher": "International Rice Research Institute",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+    "date": null,
+    "page": null,
+    "text": "Rice yield is affected by stand establishment, weeds, pests, disease and management of water and nutrients. Healthy crop establishment and monitoring help prevent losses.",
+    "keywords": "rice yield low production increase harvest improve productivity grains empty low output crop management certified seed",
+    "topics": [
+      "yield",
+      "seed",
+      "germination"
+    ],
+    "role": "specific",
+    "actions": [
+      "Use healthy, locally suitable seed and check crop stand uniformity.",
+      "Inspect for weeds and pest or disease symptoms regularly; address identified problems early.",
+      "Review water and nutrient timing with a local rice adviser for the planting method and variety."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D58",
+    "crop": "cotton",
+    "problem": "Cotton yield and crop planning",
+    "title": "Agronomy Section",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton production depends on suitable soil, seed, plant population, nutrient availability, water, weed control and pest management. Stages such as flowering and boll development require attention.",
+    "keywords": "cotton increase yield low production improve harvest productivity seed variety fiber lint fewer bolls yield",
+    "topics": [
+      "yield",
+      "seed"
+    ],
+    "role": "specific",
+    "actions": [
+      "Choose locally recommended seed and check plant establishment and row population.",
+      "Monitor crop moisture, weeds, nutrition and insect pressure through flowering and boll development.",
+      "Keep records of yield and major field constraints and ask a cotton specialist which to improve."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D59",
+    "crop": "cotton",
+    "problem": "Cotton fertility and soil management",
+    "title": "Agronomy Section",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Soil fertility and moisture management affect cotton growth. Phosphorus supports roots and potassium contributes to stress tolerance; nutrient requirements vary with soil and crop stage.",
+    "keywords": "cotton soil fertilizer fertiliser manure nutrient npk phosphorus potassium soil test organic matter urea fertility",
+    "topics": [
+      "soil",
+      "nutrient"
+    ],
+    "role": "specific",
+    "actions": [
+      "Test soil before selecting fertilizer and review previous amendments.",
+      "Check drainage and moisture in the root zone.",
+      "Use a local soil-test-based nutrient plan for the crop stage instead of guessing an amount."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D60",
+    "crop": "wheat",
+    "problem": "Soil fertility and root-zone assessment",
+    "title": "Yellow wheat",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/yellow-wheat",
+    "date": null,
+    "page": null,
+    "text": "Soil moisture, drainage and nitrogen availability can affect wheat color and performance. Saturated soil can interfere with root oxygen and nutrient uptake.",
+    "keywords": "wheat soil fertility soil test roots organic matter moist dry waterlogging fertilizer nutrients",
+    "topics": [
+      "soil",
+      "root"
+    ],
+    "role": "specific",
+    "actions": [
+      "Compare soil and root condition between affected and healthy areas.",
+      "Review recent water and nutrient application and arrange soil testing where needed.",
+      "Choose a locally suitable drainage and nutrient plan based on the findings."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D61",
+    "crop": "rice",
+    "problem": "Rice soil and nutrient management",
+    "title": "Nitrogen deficiency",
+    "publisher": "IRRI and Odisha Rice Based Cropping Systems Knowledge Bank",
+    "url": "https://rkb-odisha.in/wp-content/uploads/2024/09/nitrogen-deficiency-english.pdf",
+    "date": null,
+    "page": null,
+    "text": "Rice nutrient uptake depends on fertilizer timing, crop establishment, water management and soil conditions. Nutrient deficiency symptoms overlap; soil and plant testing help establish the cause.",
+    "keywords": "rice soil test fertility nutrient fertilizer npk organic manure soil conditions roots nutrient management",
+    "topics": [
+      "soil",
+      "root"
+    ],
+    "role": "specific",
+    "actions": [
+      "Check water distribution, establishment and recent nutrient inputs.",
+      "Use soil and plant testing or a leaf colour chart with local guidance.",
+      "Select fertilizer type and timing for the establishment method and crop stage based on test results."
+    ],
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D62",
+    "crop": "rice",
+    "problem": "Yellow leaf investigation",
+    "title": "Nitrogen deficiency in rice",
+    "publisher": "IRRI and Odisha Rice Based Cropping Systems Knowledge Bank",
+    "url": "https://rkb-odisha.in/wp-content/uploads/2024/09/nitrogen-deficiency-english.pdf",
+    "text": "Yellow rice leaves may indicate nutrient stress or other field problems. Nitrogen deficiency normally starts on older leaves; new leaves may remain greener. Similar symptoms may have different causes.",
+    "keywords": "rice yellow leaves pale yellowing tips yellow patches leaf colour chlorosis older new leaf nutrient deficiency",
+    "topics": [
+      "yellowing"
+    ],
+    "role": "triage",
+    "actions": [
+      "Compare older and newer leaves to see where yellowing begins.",
+      "Check water distribution, weeds and other visible symptoms; review past fertilizer timing.",
+      "Use a leaf colour chart or send plant and soil samples for testing before selecting a fertilizer correction."
+    ],
+    "date": null,
+    "page": null,
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D63",
+    "crop": "cotton",
+    "problem": "Yellow leaf investigation",
+    "title": "Pathology and entomology",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/pathology.html",
+    "text": "Cotton leaves may yellow because of root injury or pest stress, among other causes. Yellowing alone does not confirm a deficiency or disease. Inspect roots and visible insects as well as leaf marks.",
+    "keywords": "cotton yellow leaves yellow patches chlorosis pale leaves yellowing leaf colour weak plants",
+    "topics": [
+      "yellowing"
+    ],
+    "role": "triage",
+    "actions": [
+      "Compare affected and healthy plants including their leaf edges, roots and soil moisture.",
+      "Check leaf undersides for insects and inspect roots for galls or discolouration.",
+      "If the cause remains unclear, bring a whole affected plant and soil sample to the cotton extension adviser."
+    ],
+    "date": null,
+    "page": null,
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D64",
+    "crop": "wheat",
+    "problem": "Leaf disease investigation",
+    "title": "Diagnosing early diseases in winter wheat",
+    "publisher": "South Dakota State University Extension",
+    "url": "https://extension.sdstate.edu/diagnosing-early-diseases-winter-wheat",
+    "text": "Wheat leaf injury can have multiple causes. Tan or brown spots with yellow borders, orange rust pustules and white powdery growth are different diagnostic clues.",
+    "keywords": "wheat disease leaf infection fungus spots damaged leaves unhealthy dying drying crop leaves holes unidentified disease",
+    "topics": [
+      "disease"
+    ],
+    "role": "triage",
+    "actions": [
+      "Scout several areas and note where damage begins and whether spots are flat, powdery or raised.",
+      "Compare with healthy plants and record recent irrigation or weather changes.",
+      "Seek confirmation of the cause before using a pesticide."
+    ],
+    "date": null,
+    "page": null,
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D65",
+    "crop": "wheat",
+    "problem": "Insect scouting and plant injury",
+    "title": "Potential causes of yellowing during tillering",
+    "publisher": "Texas A&M AgriLife Extension",
+    "url": "https://texaslocalproduce.tamu.edu/files/2018/07/Potential-Causes-of-Yellowing-During-the-Tillering-Stage-of-Wheat-in-Texas.pdf",
+    "text": "Insect injury may contribute to wheat discoloration and weak growth. Other environmental and nutrient problems can look similar. The field pattern and visible insects help identify the cause.",
+    "keywords": "wheat insects bugs unknown pests worms chewing damage leaf holes pest scouting",
+    "topics": [
+      "pest"
+    ],
+    "role": "triage",
+    "actions": [
+      "Inspect affected and healthy plants and look at leaf undersides for insects, feeding marks and colonies.",
+      "Record the affected area and crop stage.",
+      "Ask an agriculture extension officer to identify insects and determine whether management is warranted."
+    ],
+    "date": null,
+    "page": null,
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D66",
+    "crop": "cotton",
+    "problem": "Cotton pest investigation",
+    "title": "Entomology: symptoms of cotton pest damage",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/ento.html",
+    "text": "Cotton pest symptoms vary: sucking pests can affect leaf colour and shape, while boll feeders and caterpillars damage shoots, buds, bolls or leaves. Scouting helps identify the pest.",
+    "keywords": "cotton unknown insect pests holes leaves eaten leaf damage worms caterpillar bugs pest attacks",
+    "topics": [
+      "pest",
+      "disease"
+    ],
+    "role": "triage",
+    "actions": [
+      "Inspect leaf undersides, young shoots, buds and bolls for pests or feeding damage.",
+      "Compare damaged plants with healthy plants and record the most affected parts.",
+      "Identify the pest before choosing an integrated control strategy."
+    ],
+    "date": null,
+    "page": null,
+    "kind": "official",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "D067",
+    "crop": "wheat",
+    "problem": "Wheat crop care",
+    "title": "Punjab Agriculture — Wheat Research Institute",
+    "publisher": "Government of Punjab",
+    "url": "https://agripunjab.gov.pk/aari-cvwheat",
+    "date": null,
+    "page": null,
+    "text": "For wheat, healthy establishment, the right local variety, balanced nutrition and timely water are the basis of a strong crop. Start with the crop stage and compare healthy and weak areas; do not choose a chemical based only on a general description.",
+    "keywords": "wheat gandum crop care general problem help guide management how grow",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Walk through several parts of the field and compare leaves, stems, roots and soil moisture.",
+      "Check planting date, variety and recent irrigation or fertilizer against local guidance.",
+      "Take photos of affected and healthy plants and show them to your district extension adviser if damage is spreading."
+    ],
+    "topics": [
+      "overview"
+    ],
+    "role": "triage"
+  },
+  {
+    "id": "D068",
+    "crop": "rice",
+    "problem": "Rice crop care",
+    "title": "How to manage pests and diseases",
+    "publisher": "IRRI Rice Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+    "date": null,
+    "page": null,
+    "text": "Rice problems can come from water, soil, weather, nutrient stress, insects or disease. Start by comparing vigorous and poorly growing parts of the field. Good establishment and prevention reduce the need for unnecessary treatment.",
+    "keywords": "rice paddy crop care general question guide help problem farming",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check water depth and distribution, weeds, leaf colour and root condition.",
+      "Inspect leaf blades, sheaths and tiller bases for injury or insects; compare affected and healthy plants.",
+      "Use seed from a reliable source and clean field equipment between seasons; consult a rice specialist for persistent damage."
+    ],
+    "topics": [
+      "overview"
+    ],
+    "role": "triage"
+  },
+  {
+    "id": "D069",
+    "crop": "cotton",
+    "problem": "Cotton crop care",
+    "title": "Monitoring pests in cotton",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/monitoring-pests-in-a-cotton-field/",
+    "date": null,
+    "page": null,
+    "text": "Check cotton regularly from emergence to boll formation. Growth, soil conditions and pest damage should be assessed together rather than treating a single visual symptom as proof of disease.",
+    "keywords": "cotton kapas general crop care problem farm guide help management",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare healthy and weak plants and inspect new leaves and leaf undersides.",
+      "Check soil moisture, roots, weeds and damaged squares or bolls.",
+      "Record where symptoms occur and whether they are spreading; ask the local cotton adviser to identify the cause before treatment."
+    ],
+    "topics": [
+      "overview"
+    ],
+    "role": "triage"
+  },
+  {
+    "id": "D070",
+    "crop": "wheat",
+    "problem": "Wheat sowing depth and emergence",
+    "title": "Seeding depth",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/seeding-depth",
+    "date": null,
+    "page": null,
+    "text": "Seed should reach moist soil without being buried too deeply. Excessive depth weakens emergence and increases the risk of a thin crop.",
+    "keywords": "wheat sow depth deep shallow drill seed placement emergence missing seed rows",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check the drill depth in several rows by uncovering a few seeds.",
+      "Aim for even placement in moist soil; use the locally recommended depth for your soil and seed.",
+      "Inspect seeds in missing rows for dryness, rot or failure to emerge."
+    ],
+    "topics": [
+      "seed_depth"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D071",
+    "crop": "wheat",
+    "problem": "Wheat seed rate and plant population",
+    "title": "Wheat production technology in rainfed Punjab",
+    "publisher": "Barani Agricultural Research Institute",
+    "url": "https://barichakwal.punjab.gov.pk/system/files/Wheat%20Production%20Technology_0.pdf#page=1",
+    "date": null,
+    "page": null,
+    "text": "For rainfed Punjab, the Barani Agricultural Research Institute guide lists 50 kg per acre as a starting seed rate, with adjustment for variety. Irrigated fields, late sowing and germination percentage may call for a different rate.",
+    "keywords": "wheat how much seed kg per acre seed rate quantity bag seeding density",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check seed germination, variety and whether the field is irrigated or rainfed.",
+      "Calibrate the drill for the locally recommended rate.",
+      "Multiply your chosen kg per acre by your land area to calculate the seed needed."
+    ],
+    "topics": [
+      "seed_rate"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D072",
+    "crop": "wheat",
+    "problem": "First irrigation and critical stages",
+    "title": "Punjab wheat irrigation advisory",
+    "publisher": "Associated Press of Pakistan / Punjab Agriculture Extension",
+    "url": "https://www.app.com.pk/domestic/punjab-sets-16-5m-acre-wheat-cultivation-target-farmers-urged-to-complete-sowing-by-nov-20/",
+    "date": null,
+    "page": null,
+    "text": "Punjab extension advice distinguishes wheat after rice from wheat after other crops. Where residual moisture is high after rice, the first irrigation can be later than after cotton or other preceding crops. Crown-root development, booting and early grain filling are important moisture-sensitive stages.",
+    "keywords": "wheat first water first irrigation days after sowing crown root booting milk watering schedule",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Dig a small hole to check moisture near roots before irrigating.",
+      "Where wheat follows cotton, maize or sugarcane, the cited advisory gives around 20–25 days after sowing for first water; after rice it gives a later 35–45-day window. Adjust for actual moisture and local advice.",
+      "Avoid standing water; check the crop again at booting and grain filling."
+    ],
+    "topics": [
+      "first_water",
+      "water"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D073",
+    "crop": "wheat",
+    "problem": "Wheat land and seedbed preparation",
+    "title": "Wheat production technology in rainfed Punjab",
+    "publisher": "Barani Agricultural Research Institute",
+    "url": "https://barichakwal.punjab.gov.pk/system/files/Wheat%20Production%20Technology_0.pdf#page=1",
+    "date": null,
+    "page": null,
+    "text": "In rainfed wheat, conserving soil moisture before planting matters. A prepared, even seedbed helps the drill place seed consistently.",
+    "keywords": "wheat land preparation seedbed plough plow tillage leveling field prepare",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check the soil is workable and moist enough for the drill.",
+      "Prepare a uniform surface and avoid excessive soil disturbance that wastes stored moisture.",
+      "Choose a locally appropriate sowing method and calibrate seed placement."
+    ],
+    "topics": [
+      "land_prep"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D074",
+    "crop": "wheat",
+    "problem": "Wheat heat stress and late sowing",
+    "title": "Planting date for small grains",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/planting-date",
+    "date": null,
+    "page": null,
+    "text": "Wheat develops best in cool growing conditions. Late planting can push grain development into hotter weather, reducing grain weight and quality.",
+    "keywords": "wheat heat hot temperature warm late sowing shriveled grain heatwave",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Assess whether the crop is already heading or filling grains.",
+      "Maintain suitable root-zone moisture during hot periods without waterlogging.",
+      "For the next season choose locally recommended planting dates and varieties adapted to the expected growing season."
+    ],
+    "topics": [
+      "heat"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D075",
+    "crop": "wheat",
+    "problem": "Wheat crop falling over",
+    "title": "Wheat production manual",
+    "publisher": "Colorado State University",
+    "url": "https://aes.colostate.edu/swrcr/wp-content/uploads/sites/92/2019/03/WheatProductionManual-1.pdf#page=163",
+    "date": null,
+    "page": null,
+    "text": "Lodging means stems lean or fall. Wind, heavy rain, dense stands, excess nitrogen and weak stems may contribute. Once plants have fallen late in grain filling, they may not stand upright again.",
+    "keywords": "wheat lodging fallen falling over bent leaning flattened stems wind rain",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check whether stems are bent, broken or uprooted, and mark affected areas.",
+      "Avoid unnecessary additional nitrogen or irrigation if soil is already wet.",
+      "Plan harvesting with the machinery operator to reduce losses; choose resistant varieties and suitable population next season."
+    ],
+    "topics": [
+      "lodging"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D076",
+    "crop": "wheat",
+    "problem": "Possible Fusarium head blight",
+    "title": "Fusarium head blight",
+    "publisher": "University of Delaware Extension",
+    "url": "https://www.udel.edu/academics/colleges/canr/cooperative-extension/fact-sheets/fusarium-head-blight/",
+    "date": null,
+    "page": null,
+    "text": "Early whitening of individual spikelets, sometimes accompanied by pink or orange mold during humid flowering conditions, can indicate Fusarium head blight. Some affected grain may contain harmful fungal toxins.",
+    "keywords": "wheat fusarium head blight scab bleached white heads pink mold orange spikelets",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect whether only sections of heads are bleached and look for fungal growth.",
+      "Keep suspect grain apart and arrange specialist identification and grain testing before using it as seed, food or feed.",
+      "Discuss resistant varieties and crop rotation for the next crop."
+    ],
+    "topics": [
+      "head_blight"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D077",
+    "crop": "wheat",
+    "problem": "Wheat rotation and disease prevention",
+    "title": "Fusarium head blight (scab)",
+    "publisher": "University of Nebraska–Lincoln CropWatch",
+    "url": "https://cropwatch.unl.edu/plant-disease/wheat/fusarium-head-blight-scab/",
+    "date": null,
+    "page": null,
+    "text": "Rotation away from susceptible cereal hosts can reduce carryover of some pathogens, including those causing head blight. Use healthy seed and consider previous crop disease history.",
+    "keywords": "wheat rotation previous crop crop sequence residues stubble disease prevention",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Review disease history and previous crops before planting.",
+      "Discuss non-host rotation and residue management with local extension.",
+      "Select a variety with resistance to locally important diseases."
+    ],
+    "topics": [
+      "rotation"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D078",
+    "crop": "wheat",
+    "problem": "Wheat fertilizer planning",
+    "title": "Soil and water interpretation and fertilizer recommendations",
+    "publisher": "Soil Fertility Research Institute Punjab",
+    "url": "https://sfri.punjab.gov.pk/system/files/SFRI%20Guide%205_0.pdf#page=17",
+    "date": null,
+    "page": null,
+    "text": "A fertilizer plan should reflect soil test results, irrigation or rainfall, and crop stage. Nitrogen, phosphorus and potassium requirements vary across fields; nutrient needs cannot be calculated reliably from acreage alone.",
+    "keywords": "wheat fertilizer npk dap potash urea nutrient schedule fertilizer plan soil report",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Get a soil sample and review previous fertilizer and manure applications.",
+      "Plan basal and later nutrient applications with the district soil laboratory recommendations for your irrigated or rainfed field.",
+      "Observe leaf colour and development after each application; avoid unnecessary extra urea."
+    ],
+    "topics": [
+      "nutrition_plan",
+      "nutrient"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D079",
+    "crop": "wheat",
+    "problem": "Thin wheat stand and tillering",
+    "title": "Seeding rate for small grains",
+    "publisher": "University of Minnesota Extension",
+    "url": "https://extension.umn.edu/agriculture/crop-production/small-grains/seeding-rate-for-small-grains",
+    "date": null,
+    "page": null,
+    "text": "Plant population depends on seed quality, establishment conditions, variety and sowing time. Wheat can produce additional shoots, called tillers, so a low early stand does not automatically mean the field must be replanted.",
+    "keywords": "wheat poor stand low plants few tillers gaps replant thin field sparse",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Count plants and tillers in representative small plots, including healthy and weak areas.",
+      "Inspect missing seedlings and roots to identify moisture, sowing or disease problems.",
+      "Discuss whether re-sowing is economical using plant counts, crop age and the remaining planting window."
+    ],
+    "topics": [
+      "stand"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D080",
+    "crop": "rice",
+    "problem": "Rice variety and sowing window",
+    "title": "Punjab Agriculture — Rice Research Institute",
+    "publisher": "Government of Punjab",
+    "url": "https://agripunjab.gov.pk/aari-cvrice",
+    "date": null,
+    "page": null,
+    "text": "Punjab rice varieties differ in maturity, grain class and sowing dates. Choose a locally approved Basmati or coarse variety according to market needs, water supply and field conditions.",
+    "keywords": "rice basmati coarse hybrid variety best seed sowing date month nursery",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check the Rice Research Institute table for the variety and its recommended sowing window.",
+      "Choose reliable seed with suitable duration and disease resistance.",
+      "Plan nursery or direct sowing according to the recommended establishment method."
+    ],
+    "topics": [
+      "variety"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D081",
+    "crop": "rice",
+    "problem": "Direct-seeded rice",
+    "title": "Dry direct-seeded rice",
+    "publisher": "Cereal Systems Initiative for South Asia",
+    "url": "https://csisa.org/wp-content/uploads/sites/2/2014/06/English-DSR-1.pdf#page=1",
+    "date": null,
+    "page": null,
+    "text": "Direct dry seeding places rice seed directly in the prepared main field rather than transplanting. A level seedbed and careful early moisture and weed management are especially important.",
+    "keywords": "rice dsr direct seed direct sowing drill dry seeded rice",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Level the field and calibrate the drill for the chosen variety.",
+      "Keep soil suitable for seed emergence and inspect rows for gaps.",
+      "Plan early weed monitoring and water management suited to direct seeding."
+    ],
+    "topics": [
+      "direct_seed"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D082",
+    "crop": "rice",
+    "problem": "Rice nursery and transplanting",
+    "title": "Rice growth and water management",
+    "publisher": "Assam Agricultural University Rice Knowledge Bank",
+    "url": "https://rkbassam.aau.ac.in/rkbassam.in/httpdocs/rice-growth",
+    "date": null,
+    "page": null,
+    "text": "Transplanted rice and direct-seeded rice need different initial water management. Young transplanted plants require shallow water during establishment; deeper flooding too early can be unsuitable for small seedlings.",
+    "keywords": "rice nursery seedlings transplant transplanting transplant shock age spacing",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Use healthy nursery plants and remove damaged seedlings or weeds.",
+      "Transplant evenly in a prepared and leveled field.",
+      "Keep initial water shallow and adjust as the plants establish; confirm spacing and age for your variety locally."
+    ],
+    "topics": [
+      "transplant"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D083",
+    "crop": "rice",
+    "problem": "Saving irrigation water in rice",
+    "title": "Water management in irrigated rice",
+    "publisher": "International Rice Research Institute",
+    "url": "https://books.irri.org/9789712202193_content.pdf#page=28",
+    "date": null,
+    "page": null,
+    "text": "Safe alternate wetting and drying (AWD) uses a field water tube to monitor water below the soil surface. IRRI describes re-irrigating suitable irrigated fields when the water table drops to about 15 cm below the surface, while protecting rice from water stress around flowering.",
+    "keywords": "rice alternate wetting drying awd save water irrigation water saving field water tube",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Use AWD only where irrigation and drainage can be controlled and the method is locally suitable.",
+      "Monitor the field water tube instead of using a fixed number of dry days.",
+      "Maintain shallow ponded water during flowering; seek guidance before changing water management in new or salt-affected fields."
+    ],
+    "topics": [
+      "awd",
+      "water"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D084",
+    "crop": "rice",
+    "problem": "Rice water depth and uneven fields",
+    "title": "Rice growth and water management",
+    "publisher": "Assam Agricultural University Rice Knowledge Bank",
+    "url": "https://rkbassam.aau.ac.in/rkbassam.in/httpdocs/rice-growth",
+    "date": null,
+    "page": null,
+    "text": "The correct depth depends on how the crop was established and its stage. Deep water can overwhelm young direct-seeded rice, while uneven fields leave some plants too wet or too dry.",
+    "keywords": "rice flood flooding too much water submerged deep standing water uneven field drainage",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare water depth at high and low spots.",
+      "Clear blocked drains or repair bunds where needed to obtain suitable shallow, even water.",
+      "Avoid sudden drying at sensitive stages; adjust to the crop stage and get local help for severe flooding."
+    ],
+    "topics": [
+      "flood",
+      "water"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D085",
+    "crop": "rice",
+    "problem": "Rice leaf folder",
+    "title": "Rice leaf folder",
+    "publisher": "Kerala Agricultural University",
+    "url": "https://www.celkau.in/crops/cereals/rice/leaffolder.php",
+    "date": null,
+    "page": null,
+    "text": "Folded leaves held together with silk and whitish feeding marks may be caused by leaf-folder larvae. Damage can look like white strips or dried leaf areas.",
+    "keywords": "rice leaf folder leaffolder folded leaves rolled web white scraped caterpillar",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Open several folded leaves and look for live caterpillars or droppings.",
+      "Inspect several parts of the field; do not judge severity from one damaged leaf.",
+      "Manage grassy weeds and avoid unnecessary nitrogen or indiscriminate sprays; ask local extension if live infestation is increasing."
+    ],
+    "topics": [
+      "leaf_folder"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D086",
+    "crop": "rice",
+    "problem": "Possible bakanae disease",
+    "title": "Bakanae disease factsheet",
+    "publisher": "Plant health factsheet",
+    "url": "https://keyserver.lucidcentral.org/key-server/data/0e090d01-0209-460e-810c-0d060708030c/media/Html/Bakanae.htm",
+    "date": null,
+    "page": null,
+    "text": "Abnormally tall, pale and thin rice with fewer tillers can indicate bakanae, a fungal disease often introduced with infected seed. Some seedlings die and surviving plants may produce poorly filled grains.",
+    "keywords": "rice bakanae foolish seedling unusually tall lanky pale thin plants",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare the height and colour of abnormal seedlings with healthy rice.",
+      "Separate suspect seed lots and ask a rice specialist to confirm the disease.",
+      "Use clean certified seed in the next nursery and follow locally approved seed-health guidance."
+    ],
+    "topics": [
+      "bakanae"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D087",
+    "crop": "rice",
+    "problem": "Possible rice false smut",
+    "title": "False smut factsheet",
+    "publisher": "Plant health factsheet",
+    "url": "https://keyserver.lucidcentral.org/key-server/data/0e090d01-0209-460e-810c-0d060708030c/media/Html/False_smut.htm",
+    "date": null,
+    "page": null,
+    "text": "False smut replaces individual grains with rounded fungal spore masses. Nearby grains can be poorly filled. This is different from ordinary brown or unfilled grain.",
+    "keywords": "rice false smut balls green orange black round grains spore balls",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Look closely for round spore balls on individual grains rather than uniform discoloration.",
+      "Keep affected seed separate and arrange identification before using it for planting.",
+      "Review sanitation, resistant varieties and balanced nitrogen management for the next season."
+    ],
+    "topics": [
+      "false_smut"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D088",
+    "crop": "rice",
+    "problem": "Rice grain discoloration and poor filling",
+    "title": "Brown spot",
+    "publisher": "IRRI Rice Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/training/fact-sheets/pest-management/diseases/item/brown-spot",
+    "date": null,
+    "page": null,
+    "text": "Brown spot can damage panicles and grains, producing dark marks or poorly filled kernels. Other causes can produce similar grain symptoms, so sample the affected heads before deciding on treatment.",
+    "keywords": "rice grain black discolored spots pecky rice brown kernels panicle poor filling",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check whether spots are also present on leaves and sheaths.",
+      "Separate visibly damaged grain from healthy grain.",
+      "Obtain identification and check soil fertility and the seed source for next planting."
+    ],
+    "topics": [
+      "grain_quality"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D089",
+    "crop": "rice",
+    "problem": "Rice rodent damage",
+    "title": "How to manage pests and diseases",
+    "publisher": "IRRI Rice Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+    "date": null,
+    "page": null,
+    "text": "Rats can damage rice plants and grain. Burrows in bunds and cut plants may indicate rodent activity. Coordinated prevention across nearby fields can be more useful than treating a single field.",
+    "keywords": "rice rats mice rodents rat holes cut plants burrows",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Walk along bunds and look for active holes and cut stems.",
+      "Repair bunds and reduce shelter around the field.",
+      "Coordinate safe rodent control with neighbours or extension; do not place poisons where people, livestock or wildlife can reach them."
+    ],
+    "topics": [
+      "rats"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D090",
+    "crop": "rice",
+    "problem": "Rice maturity and harvest timing",
+    "title": "Rice post-production",
+    "publisher": "Assam Agricultural University Rice Knowledge Bank",
+    "url": "https://rkbassam.aau.ac.in/rice-post-production",
+    "date": null,
+    "page": null,
+    "text": "An established harvest indicator is when roughly 80–85% of grains are straw-coloured, with lower grains firm. The cited guide gives a harvest moisture range of about 20–25%; confirm moisture and variety locally.",
+    "keywords": "rice harvest ready timing ripe yellow panicles percent grain moisture cutting threshing",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check panicles in several field areas, including the lower grains.",
+      "Arrange cutting and threshing promptly when the crop is ready.",
+      "Dry the harvested paddy promptly and keep it off damp soil."
+    ],
+    "topics": [
+      "harvest_timing",
+      "harvest"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D091",
+    "crop": "rice",
+    "problem": "Rice seed quality",
+    "title": "Rice seed production",
+    "publisher": "Assam Agricultural University Rice Knowledge Bank",
+    "url": "https://rkbassam.aau.ac.in/seed-production",
+    "date": null,
+    "page": null,
+    "text": "Keep seed varieties separate and dry harvested seed promptly to preserve quality. Clean equipment between varieties to prevent mixing.",
+    "keywords": "rice seed quality certified seed purity germination test seed storage",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check the seed label, purity and germination before sowing.",
+      "Use clean containers and equipment; keep seed off wet soil.",
+      "Store seed dry and separately from damaged or mixed grain."
+    ],
+    "topics": [
+      "seed_health"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D092",
+    "crop": "rice",
+    "problem": "Dry and safely store rice grain",
+    "title": "How to manage pests and diseases",
+    "publisher": "IRRI Rice Knowledge Bank",
+    "url": "https://www.knowledgebank.irri.org/step-by-step-production/growth/pests-and-diseases",
+    "date": null,
+    "page": null,
+    "text": "Stored paddy is less vulnerable to insects than milled rice. Grain needs proper drying and a clean, dry storage space; the cited IRRI guide gives below 13–14% moisture for grain storage.",
+    "keywords": "rice paddy grain storage drying moisture warehouse bags insects mould",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check moisture with a meter before bagging.",
+      "Keep bags raised from floors and away from damp walls; clean the store and exclude rodents.",
+      "Keep infested old grain separate, and inspect for moisture, mould or insects."
+    ],
+    "topics": [
+      "storage_moisture",
+      "storage"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D093",
+    "crop": "cotton",
+    "problem": "Cotton seedbed and bed-furrow planting",
+    "title": "Cotton agronomy",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://www.ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Good drainage and adequate water-holding capacity support cotton establishment. Bed-and-furrow planting is a useful option in suitable fields, especially where drainage or irrigation efficiency is important.",
+    "keywords": "cotton land preparation soil bed furrow ridge seedbed row spacing",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Prepare a level, workable seedbed and check low spots for drainage.",
+      "Discuss bed-and-furrow layout and seed placement with local extension.",
+      "Check that irrigation reaches the root zone evenly rather than flooding all rows."
+    ],
+    "topics": [
+      "land_prep"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D094",
+    "crop": "cotton",
+    "problem": "Cotton stand and thinning",
+    "title": "Cotton agronomy",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://www.ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Uneven plant spacing and weak plants can reduce a uniform cotton stand. The CCRI guide describes thinning within the early establishment period to remove weak or diseased plants.",
+    "keywords": "cotton plant population thinning sparse stand gap filling spacing",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Count healthy seedlings across multiple rows.",
+      "Identify missing or crowded plants and check emergence conditions.",
+      "Thin or fill gaps only according to the variety, crop age and recommended local population."
+    ],
+    "topics": [
+      "stand"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D095",
+    "crop": "cotton",
+    "problem": "Cotton balanced nutrient planning",
+    "title": "Cotton nutrition",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://www.ccri.gov.pk/physiology.html",
+    "date": null,
+    "page": null,
+    "text": "Cotton nutrient requirements depend on soil fertility, growth and production conditions. Split nitrogen applications can help match demand; phosphorus and potassium decisions should be based on field assessment rather than using extra urea for every symptom.",
+    "keywords": "cotton fertilizer schedule npk urea dap potash nutrients feeding plan",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Review soil analysis and record previous fertilizer applications.",
+      "Check plant development, fruiting and leaf colour before planning the next input.",
+      "Ask the local soil laboratory for a stage-specific NPK plan; avoid excessive late nitrogen."
+    ],
+    "topics": [
+      "nutrition_plan",
+      "nutrient"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D096",
+    "crop": "cotton",
+    "problem": "Cotton water during flowering and boll growth",
+    "title": "Cotton irrigation",
+    "publisher": "Central Cotton Research Institute, Multan",
+    "url": "https://ccri.gov.pk/agronomy.html",
+    "date": null,
+    "page": null,
+    "text": "Flowering and fruiting are moisture-sensitive stages. Water demand varies with soil type and rainfall, so a fixed number of days between irrigations is not suitable for every field.",
+    "keywords": "cotton water irrigation flowering fruiting boll formation critical stage drought",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check soil moisture below the surface and the crop stage.",
+      "Use furrow irrigation if suited to the field, and avoid prolonged standing water.",
+      "Review irrigation as bolls open; adapt to actual rainfall and local crop advice."
+    ],
+    "topics": [
+      "flower_water",
+      "water"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D097",
+    "crop": "cotton",
+    "problem": "Possible cotton boll rot",
+    "title": "Cotton diseases and boll rots",
+    "publisher": "University of Missouri Extension",
+    "url": "https://extension.missouri.edu/publications/ipm1025/4",
+    "date": null,
+    "page": null,
+    "text": "Bolls with brown lesions that become dark and decay in humid weather may have boll rot. Wounds caused by feeding insects can allow infection.",
+    "keywords": "cotton boll rot black bolls rotting brown spots wet bolls fungal",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect several damaged bolls for spreading dark lesions and insect entry wounds.",
+      "Check whether dense growth and wet conditions are keeping the canopy humid; avoid excessive irrigation or nitrogen.",
+      "Arrange identification and discuss pest and canopy management with the cotton adviser."
+    ],
+    "topics": [
+      "boll_rot"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D098",
+    "crop": "cotton",
+    "problem": "Possible cotton Fusarium wilt",
+    "title": "Fusarium wilt",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/fusarium-wilt/",
+    "date": null,
+    "page": null,
+    "text": "Wilt, yellow lower leaves and brown discoloration inside the lower stem or taproot can indicate Fusarium wilt. Root damage and other wilt diseases may look similar.",
+    "keywords": "cotton fusarium wilt brown vascular stem taproot wilting",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Compare whole weak and healthy plants; examine the lower stem and root.",
+      "Do not move suspect soil or planting material unnecessarily between fields.",
+      "Ask for disease identification and locally resistant varieties before planning the next crop."
+    ],
+    "topics": [
+      "fusarium"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D099",
+    "crop": "cotton",
+    "problem": "Possible cotton Verticillium wilt",
+    "title": "Verticillium wilt",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/verticillium-wilt/",
+    "date": null,
+    "page": null,
+    "text": "Yellowing between leaf veins followed by dead patches and wilting can occur with Verticillium wilt. Similar symptoms require confirmation before selecting management.",
+    "keywords": "cotton verticillium wilt interveinal yellow brown patches veins",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect interveinal yellowing and stem discoloration in several plants.",
+      "Mark affected patches and arrange a plant sample for identification.",
+      "Discuss resistant varieties and appropriate rotation with a cotton specialist."
+    ],
+    "topics": [
+      "verticillium"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D100",
+    "crop": "cotton",
+    "problem": "Cotton seedling rot and damping-off",
+    "title": "Cotton seedling diseases",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/seedling-diseases/",
+    "date": null,
+    "page": null,
+    "text": "Rotted seeds, seedlings dying at emergence, or reddish sunken stem lesions may indicate seedling diseases. Cool, wet or poorly drained conditions can hinder establishment.",
+    "keywords": "cotton damping off seedling rot dying seedlings stem lesion early seedling disease",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Dig up a few failed seedlings and inspect seeds, roots and stem bases.",
+      "Check drainage and avoid waterlogging in young cotton.",
+      "Confirm the disease before selecting seed treatment or deciding whether to replant."
+    ],
+    "topics": [
+      "seedling_disease"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D101",
+    "crop": "cotton",
+    "problem": "Possible cotton root-knot nematodes",
+    "title": "Cotton nematodes",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/nematodes/",
+    "date": null,
+    "page": null,
+    "text": "Root swellings or galls can be linked to root-knot nematodes, which interfere with water and nutrient uptake. Root examination and testing are needed because stunting alone is nonspecific.",
+    "keywords": "cotton root knot nematodes galls swollen knots roots",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Dig up affected and healthy plants with intact roots.",
+      "Check for galls and send soil and root samples for identification.",
+      "Plan suitable resistant varieties and rotations with a local adviser."
+    ],
+    "topics": [
+      "nematodes"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D102",
+    "crop": "cotton",
+    "problem": "Cotton leaf-eating caterpillars",
+    "title": "Beet armyworm",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/beet-armyworm/",
+    "date": null,
+    "page": null,
+    "text": "Armyworm larvae can feed on seedlings, growing tips, squares and small bolls. Early damage sometimes develops when larvae move from nearby weeds into cotton.",
+    "keywords": "cotton armyworm caterpillar leaf eaten holes chewing worms",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect damaged leaves and plant tips for live larvae and egg masses.",
+      "Check field edges and weeds for the source of infestation.",
+      "Monitor spread and have the caterpillar identified before applying a treatment."
+    ],
+    "topics": [
+      "armyworm"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D103",
+    "crop": "cotton",
+    "problem": "Cotton rotation for root health and pests",
+    "title": "Cotton crop rotation",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/crop-rotation/",
+    "date": null,
+    "page": null,
+    "text": "Crop rotation can help maintain soil productivity and limit some root pathogens and pests. The best rotation depends on which organisms are present and which alternative crops are suitable locally.",
+    "keywords": "cotton rotation previous crops soil disease pest prevention",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Review the field history for repeated wilt, seedling disease or root galls.",
+      "Have the trouble identified and select a non-host rotation with local advice.",
+      "Use healthy seed and check drainage and soil fertility before returning to cotton."
+    ],
+    "topics": [
+      "rotation"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D104",
+    "crop": "cotton",
+    "problem": "Regular cotton field scouting",
+    "title": "Monitoring pests in cotton",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/monitoring-pests-in-a-cotton-field/",
+    "date": null,
+    "page": null,
+    "text": "Cotton pest risks change as plants develop. Inspect young leaves early, then leaves, squares and bolls as fruiting begins; count live pests and natural enemies before deciding whether action is needed.",
+    "keywords": "cotton scout monitor pest count spray timing beneficial insects natural enemies",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Walk a representative route through the field and sample several plants.",
+      "Look under leaves and examine growing tips and fruiting structures.",
+      "Record pest numbers and damage over time; use local action thresholds rather than spraying by calendar."
+    ],
+    "topics": [
+      "scouting"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D105",
+    "crop": "cotton",
+    "problem": "Cotton seed and establishment planning",
+    "title": "Preplant to planting",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/cotton/preplant-to-planting/",
+    "date": null,
+    "page": null,
+    "text": "Check field history, soil conditions and seed health before planting. Good establishment reduces exposure to early seedling problems; previous disease or nematode trouble may warrant rotation or other preventive measures.",
+    "keywords": "cotton seed quality certified seed germination planting seed treatment",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Choose reliable locally approved seed and check germination.",
+      "Check soil warmth, drainage and seedbed condition before planting.",
+      "Tell extension about prior seedling disease or root problems when planning the crop."
+    ],
+    "topics": [
+      "seed_health"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D106",
+    "crop": "cotton",
+    "problem": "Cotton picking and clean lint",
+    "title": "Crop productivity and input management",
+    "publisher": "Government of Punjab, Agriculture Department",
+    "url": "https://agripunjab.gov.pk/urdu/node/29",
+    "date": null,
+    "page": null,
+    "text": "Contamination-free picking is important for cotton quality. Keep harvested cotton clean and separate from foreign materials, and avoid mixing wet or dirty cotton with good dry cotton.",
+    "keywords": "cotton picking lint quality contamination clean cotton open bolls storage",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Pick mature open bolls when cotton is dry.",
+      "Use clean containers and keep picked cotton away from soil and plastic waste.",
+      "Separate stained or damaged material and keep stored cotton dry."
+    ],
+    "topics": [
+      "picking_quality",
+      "harvest",
+      "storage"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D107",
+    "crop": "wheat",
+    "problem": "Possible stem rust (black rust)",
+    "title": "Stem rusts of wheat and other small grains",
+    "publisher": "UC Integrated Pest Management",
+    "url": "https://ipm.ucanr.edu/agriculture/small-grains/stem-rusts-of-wheat-barley-and-oats/",
+    "date": null,
+    "page": null,
+    "text": "Long raised reddish marks that rupture the surface of wheat stems may indicate stem rust. Mature pustules can become dark or black; leaf rust and stripe rust tend to have different patterns.",
+    "keywords": "wheat stem black rust reddish brown pustules stem sheath",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Examine stems and sheaths on several affected and healthy plants.",
+      "Compare the shape and colour of pustules; obtain prompt field identification if they are spreading.",
+      "Use locally resistant varieties and follow current extension recommendations for prevention."
+    ],
+    "topics": [
+      "stem_rust"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D108",
+    "crop": "cotton",
+    "problem": "Possible cotton bacterial blight",
+    "title": "Bacterial blight of cotton",
+    "publisher": "NC State Extension",
+    "url": "https://content.ces.ncsu.edu/bacterial-blight-angular-leaf-spot-of-cotton",
+    "date": null,
+    "page": null,
+    "text": "Angular brown-bordered leaf lesions, sometimes with yellow margins or darkened veins, may indicate bacterial blight. Stems and bolls can also be affected, particularly after wet weather.",
+    "keywords": "cotton bacterial blight angular leaf spot black arm blackleg water soaked leaf veins",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Inspect lesion shape and whether stem or boll symptoms are present.",
+      "Document recent wet weather and arrange identification of affected tissue.",
+      "Select clean seed and locally resistant varieties, and discuss managing infected residues with local extension."
+    ],
+    "topics": [
+      "bacterial_blight"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D109",
+    "crop": "rice",
+    "problem": "Possible rice tungro or virus-like symptoms",
+    "title": "Safeguarding plant health for sustainable rice",
+    "publisher": "International Rice Research Institute",
+    "url": "https://ricetoday.irri.org/wp-content/uploads/2025/05/Safeguarding-Plant-Health-for-Sustainable-Rice-V2.pdf#page=5",
+    "date": null,
+    "page": null,
+    "text": "Stunting together with yellow or orange leaf discoloration and leafhopper activity may indicate a rice virus problem. Similar colour changes can arise from nutrient stress, so visual symptoms alone are not conclusive.",
+    "keywords": "rice tungro virus yellow orange stunted leafhoppers yellow tips",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Check whether yellow-orange discoloration starts at the leaf tips and whether leafhoppers are present.",
+      "Compare the patch pattern and growth of affected plants with healthy plants.",
+      "Seek confirmation from extension and locally suitable resistant seed or prevention guidance."
+    ],
+    "topics": [
+      "tungro"
+    ],
+    "role": "specific"
+  },
+  {
+    "id": "D110",
+    "crop": "wheat",
+    "problem": "Safe crop protection decisions",
+    "title": "Risk mitigation in pesticide use",
+    "publisher": "FAO Pesticide Registration Toolkit",
+    "url": "https://www.fao.org/pesticide-registration-toolkit/registration-tools/risk-mitigation/en/",
+    "date": null,
+    "page": null,
+    "text": "First identify the target pest, disease or weed and check whether treatment is necessary. Use only locally registered products for the crop and target problem; product labels specify how they may be used safely.",
+    "keywords": "wheat spray pesticide herbicide fungicide insecticide chemical mix dose treatment safety",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Confirm the problem and ask a trained local adviser about locally registered products.",
+      "Follow the product label for application, protective clothing, waiting periods and restrictions; never guess a dose or use an unapproved mixture.",
+      "Avoid spray drift and protect people, livestock, pollinators and water sources."
+    ],
+    "topics": [
+      "spray_safety"
+    ],
+    "role": "support"
+  },
+  {
+    "id": "D111",
+    "crop": "rice",
+    "problem": "Safe crop protection decisions",
+    "title": "Risk mitigation in pesticide use",
+    "publisher": "FAO Pesticide Registration Toolkit",
+    "url": "https://www.fao.org/pesticide-registration-toolkit/registration-tools/risk-mitigation/en/",
+    "date": null,
+    "page": null,
+    "text": "First identify the target pest, disease or weed and check whether treatment is necessary. Use only locally registered products for the crop and target problem; product labels specify how they may be used safely.",
+    "keywords": "rice spray pesticide herbicide fungicide insecticide chemical mix dose treatment safety",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Confirm the problem and ask a trained local adviser about locally registered products.",
+      "Follow the product label for application, protective clothing, waiting periods and restrictions; never guess a dose or use an unapproved mixture.",
+      "Avoid spray drift and protect people, livestock, pollinators and water sources."
+    ],
+    "topics": [
+      "spray_safety"
+    ],
+    "role": "support"
+  },
+  {
+    "id": "D112",
+    "crop": "cotton",
+    "problem": "Safe crop protection decisions",
+    "title": "Risk mitigation in pesticide use",
+    "publisher": "FAO Pesticide Registration Toolkit",
+    "url": "https://www.fao.org/pesticide-registration-toolkit/registration-tools/risk-mitigation/en/",
+    "date": null,
+    "page": null,
+    "text": "First identify the target pest, disease or weed and check whether treatment is necessary. Use only locally registered products for the crop and target problem; product labels specify how they may be used safely.",
+    "keywords": "cotton spray pesticide herbicide fungicide insecticide chemical mix dose treatment safety",
+    "kind": "official",
+    "checked_on": "2026-12-29",
+    "actions": [
+      "Confirm the problem and ask a trained local adviser about locally registered products.",
+      "Follow the product label for application, protective clothing, waiting periods and restrictions; never guess a dose or use an unapproved mixture.",
+      "Avoid spray drift and protect people, livestock, pollinators and water sources."
+    ],
+    "topics": [
+      "spray_safety"
+    ],
+    "role": "support"
+  }
+]

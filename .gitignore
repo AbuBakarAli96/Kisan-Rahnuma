@@ -1,0 +1,12 @@
+.env
+**/.venv/
+**/__pycache__/
+**/.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+ml/data/raw/*
+ml/data/processed/*
+.DS_Store
+# Private data/model: do not publish before rights and privacy clearance.
+backend/data/cleaned_queries.csv
+backend/artifacts/model.joblib

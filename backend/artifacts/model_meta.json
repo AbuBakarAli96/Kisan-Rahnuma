@@ -1,0 +1,190 @@
+{
+  "trained_on": "2026-12-29",
+  "dataset": "KCC Cleaned English Dataset",
+  "dataset_revision": "738ca6fc07497fb40fc9299823cce59c3e0db426",
+  "sklearn_version": "1.8.0",
+  "split_sizes": {
+    "train": 21000,
+    "validation": 4500,
+    "test": 4500
+  },
+  "labels": [
+    "Cultural Practices",
+    "Nutrient Management",
+    "Plant Protection",
+    "Seeds & Varieties",
+    "Water Management",
+    "Weed Management"
+  ],
+  "accuracy": 0.7668888888888888,
+  "macro_f1": 0.6851661762038969,
+  "baseline_accuracy": 0.4068888888888889,
+  "baseline_macro_f1": 0.09640393829305534,
+  "classification_report": {
+    "Cultural Practices": {
+      "precision": 0.4804597701149425,
+      "recall": 0.34206219312602293,
+      "f1-score": 0.39961759082217974,
+      "support": 611.0
+    },
+    "Nutrient Management": {
+      "precision": 0.7544554455445545,
+      "recall": 0.79375,
+      "f1-score": 0.7736040609137056,
+      "support": 960.0
+    },
+    "Plant Protection": {
+      "precision": 0.8364879074658255,
+      "recall": 0.8689240851993446,
+      "f1-score": 0.8523975354942406,
+      "support": 1831.0
+    },
+    "Seeds & Varieties": {
+      "precision": 0.7421777221526908,
+      "recall": 0.8213296398891967,
+      "f1-score": 0.779750164365549,
+      "support": 722.0
+    },
+    "Water Management": {
+      "precision": 0.47058823529411764,
+      "recall": 0.4444444444444444,
+      "f1-score": 0.45714285714285713,
+      "support": 36.0
+    },
+    "Weed Management": {
+      "precision": 0.875,
+      "recall": 0.8235294117647058,
+      "f1-score": 0.8484848484848485,
+      "support": 340.0
+    },
+    "accuracy": 0.7668888888888888,
+    "macro avg": {
+      "precision": 0.6931948467620218,
+      "recall": 0.6823399624039523,
+      "f1-score": 0.6851661762038969,
+      "support": 4500.0
+    },
+    "weighted avg": {
+      "precision": 0.755497999488391,
+      "recall": 0.7668888888888888,
+      "f1-score": 0.7589972764385292,
+      "support": 4500.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      209,
+      98,
+      138,
+      142,
+      9,
+      15
+    ],
+    [
+      63,
+      762,
+      105,
+      23,
+      3,
+      4
+    ],
+    [
+      67,
+      115,
+      1591,
+      35,
+      3,
+      20
+    ],
+    [
+      73,
+      20,
+      35,
+      593,
+      1,
+      0
+    ],
+    [
+      8,
+      4,
+      6,
+      1,
+      16,
+      1
+    ],
+    [
+      15,
+      11,
+      27,
+      5,
+      2,
+      280
+    ]
+  ],
+  "min_confidence": 0.35,
+  "validation_coverage": 0.986,
+  "validation_selective_accuracy": 0.7854406130268199,
+  "validation_threshold_grid": [
+    [
+      0.35,
+      0.986,
+      0.7854406130268199
+    ],
+    [
+      0.4,
+      0.9631111111111111,
+      0.7953391785879096
+    ],
+    [
+      0.45,
+      0.9322222222222222,
+      0.8061978545887962
+    ],
+    [
+      0.5,
+      0.8875555555555555,
+      0.8222333500250375
+    ],
+    [
+      0.55,
+      0.8417777777777777,
+      0.8423970432946146
+    ],
+    [
+      0.6,
+      0.7977777777777778,
+      0.852924791086351
+    ],
+    [
+      0.65,
+      0.7553333333333333,
+      0.8681965283907032
+    ],
+    [
+      0.7,
+      0.7031111111111111,
+      0.8846396965865992
+    ],
+    [
+      0.75,
+      0.6517777777777778,
+      0.8994203886805319
+    ],
+    [
+      0.8,
+      0.5908888888888889,
+      0.909740503948853
+    ],
+    [
+      0.85,
+      0.5217777777777778,
+      0.9203577512776832
+    ],
+    [
+      0.9,
+      0.42488888888888887,
+      0.9288702928870293
+    ]
+  ],
+  "note": "Evaluation on held-out unique normalized questions from the sampled historical Indian dataset, not on Pakistani farms."
+}

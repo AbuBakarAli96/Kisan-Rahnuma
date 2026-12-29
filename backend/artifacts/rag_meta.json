@@ -1,0 +1,13 @@
+{
+  "official": 112,
+  "documents": 112,
+  "embedding": "TF-IDF (lexical vectors)",
+  "splitter": "LangChain RecursiveCharacterTextSplitter",
+  "index": "FAISS when installed; equivalent sparse cosine fallback",
+  "min_score": 0.12,
+  "word_only_evaluation_min_score": 0.12,
+  "chat_lexical_floor": 0.3,
+  "chat_selection": "topic alignment or lexical evidence; crop guide fallback",
+  "hybrid_max_score": 1.19,
+  "mode": "extractive, source-linked response; no LLM"
+}
