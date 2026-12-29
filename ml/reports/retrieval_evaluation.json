@@ -1,0 +1,188 @@
+{
+  "threshold": 0.12,
+  "correct": 20,
+  "total": 20,
+  "probes": [
+    {
+      "crop": "wheat",
+      "question": "yellow stripes orange pustules rust on wheat foliage",
+      "expected": "Yellow rust",
+      "retrieved": [
+        "Leaf rust",
+        "Yellow rust",
+        "Yellow rust"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "wheat",
+      "question": "scattered orange brown dusty rust spots on leaves",
+      "expected": "Leaf rust",
+      "retrieved": [
+        "Leaf rust",
+        "Yellow rust",
+        "Leaf disease investigation"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "diamond shaped spindle grey brown lesions rice blast",
+      "expected": "Rice blast",
+      "retrieved": [
+        "Rice blast",
+        "Brown spot"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "small whiteflies sticky honeydew leaves stunted",
+      "expected": "Whitefly",
+      "retrieved": [
+        "Whitefly"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "tiny slender thrips deformed seedlings",
+      "expected": "Thrips",
+      "retrieved": [
+        "Thrips",
+        "Cotton insect pests"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "pink bollworm larvae inside bolls",
+      "expected": "Pink bollworm",
+      "retrieved": [
+        "Pink bollworm"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "wheat",
+      "question": "best cricket bats and football results",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "how do I reset my phone password",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "what is the price of a laptop",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "watch movies and buy tickets",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "bacterial blight rice foliage",
+      "expected": "Bacterial blight",
+      "retrieved": [
+        "Bacterial blight",
+        "Rice diseases"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "rice irrigation water wet dry alternate",
+      "expected": "Irrigation management",
+      "retrieved": [
+        "Irrigation management"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "wheat",
+      "question": "wheat lower leaves yellow nitrogen deficiency",
+      "expected": "Possible nitrogen deficiency",
+      "retrieved": [
+        "Possible nitrogen deficiency",
+        "Tan spot symptoms",
+        "Nutrient deficiency symptoms"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "cotton nutrient deficiency nitrogen soil analysis",
+      "expected": "Possible nutrient deficiency",
+      "retrieved": [
+        "Possible nutrient deficiency"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "green aphids and honeydew on cotton leaves",
+      "expected": "Cotton aphid",
+      "retrieved": [
+        "Cotton aphid",
+        "Yellow leaf investigation",
+        "Whitefly"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "plant hopper stem borer leaf folder insect pests",
+      "expected": "Rice insect pests",
+      "retrieved": [
+        "Rice insect pests",
+        "Stem borer symptoms",
+        "Rice pest prevention"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "wheat",
+      "question": "aphid sucking insects wheat crop pest",
+      "expected": "Wheat aphid",
+      "retrieved": [
+        "Wheat aphid",
+        "Insect scouting and plant injury"
+      ],
+      "pass": true
+    },
+    {
+      "crop": "cotton",
+      "question": "how do I cook pasta for dinner",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    },
+    {
+      "crop": "rice",
+      "question": "football goal keeper training",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    },
+    {
+      "crop": "wheat",
+      "question": "what is the capital of Japan",
+      "expected": null,
+      "retrieved": [],
+      "pass": true
+    }
+  ],
+  "limitation": "Authored lexical retrieval checks, not independent farm diagnostic accuracy."
+}

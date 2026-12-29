@@ -1,0 +1,70 @@
+Kaggle derived: (7949, 10) Labeled KCC: (30000, 10)
+Raw Kaggle columns: ['questions', 'answers']
+Missing in original Kaggle: {'questions': 0, 'answers': 123}
+crop
+rice      7760
+wheat      178
+cotton      11
+count    7949.00
+mean        8.50
+std         3.39
+min         1.00
+25%         7.00
+50%         8.00
+75%        10.00
+max        64.00
+count    7949.00
+mean       12.99
+std        11.32
+min         1.00
+25%         7.00
+50%        10.00
+75%        15.00
+max       265.00
+        count  median  mean
+crop                       
+cotton     11     7.0  7.00
+rice     7760     8.0  8.53
+wheat     178     7.0  7.29
+Pearson r: 0.371
+             stage   rows
+     Original rows 178939
+      Nonempty Q&A 178815
+Distinct questions  83335
+One supported crop   7949
+query_type
+Plant Protection       12208
+Nutrient Management     6395
+Seeds & Varieties       4812
+Cultural Practices      4074
+Weed Management         2267
+Water Management         244
+state
+Odisha               8802
+West Bengal          3899
+Andhra Pradesh       3279
+Punjab               2108
+Tamilnadu            1538
+Assam                1392
+Bihar                1291
+Karnataka            1253
+Telangana            1158
+Jammu And Kashmir    1066
+query_type  Cultural Practices  Nutrient Management  Plant Protection  Seeds & Varieties  Water Management  Weed Management
+crop                                                                                                                       
+cotton                     418                  867              1676                382                21              150
+rice                      3038                 4863              9605               3592               126             1780
+wheat                      618                  665               927                838                97              337
+question
+paddy          14485
+asking          5608
+control         4391
+regarding       3757
+information     3374
+management      2969
+cotton          2755
+rice            2621
+wheat           2435
+dose            2356
+asked           2251
+fertilizer      1986
