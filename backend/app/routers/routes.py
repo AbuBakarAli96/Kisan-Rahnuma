@@ -89,4 +89,4 @@ def farmer_chat(body:ChatRequest,request:Request):
     p=request.app.state.predictor
     r=request.app.state.retriever
     if p is None or r is None: raise HTTPException(503,'Model or retrieval index is not ready.')
-    return ok(chat(p,r,body.query,body.crop_context,body.previous_question))
+    return ok(chat(p,r,body.query,body.crop_context,body.previous_question,body.greeting_period))

@@ -22,7 +22,7 @@ async def lifespan(app):
     try: app.state.retriever=Retriever()
     except Exception: log.error('Retriever not ready; build retrieval artifacts.')
     yield
-app=FastAPI(title='Kisan Rahnuma API',version='7.0.0',lifespan=lifespan,description='CSV/Pandas farmer-adviser chatbot with ML classification and source-grounded guidance. No farmer requests are stored.')
+app=FastAPI(title='Kisan Rahnuma API',version='8.0.0',lifespan=lifespan,description='CSV/Pandas farmer-adviser chatbot with ML classification and source-grounded guidance. No farmer requests are stored.')
 app.add_middleware(CORSMiddleware,allow_origins=ORIGINS,allow_credentials=False,allow_methods=['GET','POST'],allow_headers=['Content-Type'])
 @app.middleware('http')
 async def limit_size(request,call_next):

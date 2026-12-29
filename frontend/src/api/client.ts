@@ -36,4 +36,4 @@ export const api={
  queries:(f:Filters,search:string,sort:string,page:number,pageSize:number,s?:AbortSignal)=>request<QueryResult>('/queries'+query({...f,search,sort,page,page_size:pageSize}),s),
  predict:(b:{crop:string;description:string})=>request<Prediction>('/predict',undefined,b)
 };
-export const chatApi=(b:{query:string;crop_context:string|null;previous_question:string|null},s?:AbortSignal)=>request<ChatResponse>('/chat',s,b);
+export const chatApi=(b:{query:string;crop_context:string|null;previous_question:string|null;greeting_period?:'morning'|'afternoon'|'evening'|'night'},s?:AbortSignal)=>request<ChatResponse>('/chat',s,b);

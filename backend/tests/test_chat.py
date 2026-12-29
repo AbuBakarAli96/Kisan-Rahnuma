@@ -47,7 +47,7 @@ def test_no_unsafe_guess(client):
     d=ask(client,'My tomato leaves have yellow stripes',crop_context='wheat')
     assert d['status']=='needs_crop' and d['crop'] is None
     d=ask(client,'wheat')
-    assert_answer(d,'Wheat crop care')
+    assert d['status']=='needs_detail' and not d['sources'] and d['choices']
 
 def test_greeting(client): assert ask(client,'Hello')['prediction'] is None
 

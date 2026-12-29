@@ -27,3 +27,15 @@
 .similarity-source small{font-size:11px;color:#6a7b6b}
 
 .similarity-threshold{font-size:11px;font-weight:600;color:#526352}.similarity-rejected summary>strong,.similarity-rejected .similarity-threshold{color:#9b542a}.similarity-rejected{background:#fcf7ee;border-color:#ebddc7}
+
+/* V8: farmer chat first; course demonstration remains one click away. */
+.side-nav .dashboard-toggle{margin-top:8px}
+.dashboard-toggle span{flex:1}
+.dashboard-toggle svg:last-child{flex:none;color:#b8cdb9;transition:transform .18s ease}
+.side-nav .dashboard-current{color:#fff}
+.dashboard-nav{display:flex;flex-direction:column;gap:3px;margin:0 0 6px 17px;padding:3px 0 3px 8px;border-left:1px solid #527563}
+.dashboard-nav button{width:100%;padding:9px 10px}
+.welcome h1{max-width:650px;margin-left:auto;margin-right:auto}
+.welcome-greeting{display:block;margin-bottom:8px;font-size:clamp(21px,2.8vw,30px);letter-spacing:-.7px;color:#39714e}
+.welcome .example-list button{min-height:79px}
+@media(max-width:640px){.welcome .example-list button{min-height:58px}.welcome-greeting{font-size:22px}}

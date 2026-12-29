@@ -1,27 +1,27 @@
-# Kisan Rahnuma — IDS Semester Edition (V7 — Farmer-first advisory)
+# Kisan Rahnuma — IDS Semester Edition (V8 — Guided conversation)
 
-A farmer-query intelligence and agricultural advisory project for Introduction to Data Science. The home page is a simple chat for wheat, rice and cotton. Separate pages demonstrate the coursework requirements: historical CSV exploration, descriptive statistics, interactive Recharts charts, Logistic Regression predictions, model evaluation and methodology.
+A farmer-query intelligence and agricultural advisory project for Introduction to Data Science. The home page is a simple chat for wheat, rice and cotton. Open **Project dashboard** from the sidebar to reveal the separate pages that demonstrate the coursework requirements: historical CSV exploration, descriptive statistics, interactive Recharts charts, Logistic Regression predictions, model evaluation and methodology.
 
 **No database, Ollama, cloud AI service, API key, authentication or LangGraph.** The assistant uses spelling normalization, a curated catalog, LangChain document chunking, TF-IDF/FAISS local similarity search and source-linked extracted guidance. It is an extractive retrieval-grounded assistant, not an LLM generating arbitrary text. If your instructor specifically expects a generative LLM in RAG, confirm acceptance of the extractive approach.
 
 ## Quick start — Windows PowerShell
 
 1. Extract the entire ZIP to Downloads. Stop any old API server with Ctrl+C.
-2. Open PowerShell and enter the extracted V7 backend. Change the path if your extraction folder is different.
+2. Open PowerShell and enter the extracted V8 backend. Change the path if your extraction folder is different.
 
-        cd "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v7_Farmer_First\kisan-rahnuma\backend"
+        cd "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v8_Guided_Conversation\kisan-rahnuma\backend"
 
-### Option A: reuse your existing V6.2 Python environment
+### Option A: reuse your existing V7 Python environment
 
-If you already installed the V6.2 packages, start V7 using that interpreter (your current directory must be the new backend):
+If you already installed the V7 packages, start V8 using that interpreter (your current directory must be the new backend):
 
-        & "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v6_2_Threshold_75\kisan-rahnuma\backend\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+        & "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v7_Farmer_First\kisan-rahnuma\backend\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 
 Open http://127.0.0.1:8000. Keep this terminal open. No separate frontend command is needed because the built frontend is included.
 
-### Option B: fresh environment (if the V6 interpreter is missing)
+### Option B: fresh environment (if the V7 interpreter is missing)
 
-Run the following one at a time from the V7 backend directory. Use Python 3.11 or 3.12 (64-bit). Your previous log showed Python 3.11.
+Run the following one at a time from the V8 backend directory. Use Python 3.11 or 3.12 (64-bit). Your previous log showed Python 3.11.
 
         py -3.11 -m venv .venv
         .\.venv\Scripts\python.exe -m pip install --upgrade pip
@@ -34,6 +34,10 @@ Alternative: double-click setup-windows.bat once, then start-windows.bat each ti
 
 ### Test the app
 
+- **Guided conversation:** send "hi", choose Wheat, then type "my weat croo has some issue". The assistant should ask what changes you see. Type "yellow patches"; the assistant provides sourced guidance and asks whether the marks are flat or powdery. Selecting a crop alone is not a request for a generic care article.
+- The 3 welcome cards select a crop. The welcome greeting uses the browser's local time, and each new conversation rotates through four question prompts.
+- Click **Project dashboard** to access the required academic pages; it starts collapsed in farmer chat.
+
 - Ask assistant: "my wheet leavs yelow strpes", "my rice cropp grouth vry low", "gandum ke patay peelay hain". Each should return practical guidance and linked sources immediately. Try a new topic, such as "rice leaves folded with silk", "cotton bolls are black and rotting", or "wheat crop falling over after rain".
 - Overview: switch dataset and filter crop. The KPI totals change.
 - Explore data: search "pest", filter cotton, sort or page the rows.
@@ -43,7 +47,7 @@ Alternative: double-click setup-windows.bat once, then start-windows.bat each ti
 
 ### Frontend development (only if editing React)
 
-Open a second PowerShell terminal in the V7 project root. Install Node.js 22+ LTS if needed.
+Open a second PowerShell terminal in the V8 project root. Install Node.js 22+ LTS if needed.
 
         cd frontend
         npm ci
@@ -133,6 +137,8 @@ Backend Dockerfile, Render blueprint, .env.example, .gitignore and instructions 
 
 ## Screenshots of the local app
 ![Farmer chat](docs/screenshots/chat_home.png)
+![Guided question](docs/screenshots/guided_question.png)
+![Guided advice](docs/screenshots/guided_answer.png)
 ![Rice growth advice](docs/screenshots/chat_answer.png)
 ![Live Kaggle dashboard](docs/screenshots/overview.png)
 ![ML prediction](docs/screenshots/predictions.png)
@@ -145,3 +151,13 @@ Backend Dockerfile, Render blueprint, .env.example, .gitignore and instructions 
 - 112 curated passages cover wheat, rice and cotton. This extends the 66 passages in V6.2 by 46 original summaries of verified agricultural references, including Punjab Agriculture, IRRI, CCRI Multan and university extension. See docs/KNOWLEDGE_BASE.md. The local historical datasets and Logistic Regression classification model are unchanged.
 - LangChain and FAISS remain part of the local retrieval pipeline. The prebuilt sparse word matrix also supports equivalent cosine retrieval if FAISS is unavailable. The index is built in memory at startup. No database, server-side farmer account, LLM, cloud AI key or paid service is added.
 - A general crop guide is not a diagnosis. The system cannot know current field conditions without observations, and cannot invent a chemical dosage or live weather/market price. It is intended to help farmers decide what to inspect and do next, not replace local extension review.
+
+
+## V8 — guided conversation and simplified navigation
+
+- When the farmer selects a crop or describes an unspecified problem, the chat asks a focused question rather than repeating general crop-care steps. Quick replies help describe symptoms; if the user only identifies a plant part, the next prompt asks what is visible on that part.
+- If the farmer directly describes a symptom (or asks a specific cultivation question), the previous V7 answer-first retrieval remains in use. Crop-less symptom questions retain context when the user identifies the crop. For growth questions, crop age, leaf colour and water/weed observations are requested one at a time. The assistant does not ask for details already supplied in the case.
+- The backend remains stateless. React sends the selected crop and recent user observations with each request. A new conversation or explicit crop selection starts a fresh case, except when a farmer has provided a symptom and is answering the crop clarification. Old quick replies are no longer clickable after the conversation advances.
+- The welcome page contains exactly one tile per crop, adjusts the salutation to the browser's local clock (morning 05:00–11:59, afternoon 12:00–16:59, evening 17:00–21:59, otherwise Hello), and rotates four welcome prompts when a conversation is reset. The optional API greeting period is validated; no location or exact time is sent.
+- The **Project dashboard** group preserves all the teacher's academic functionality. See docs/DASHBOARD_REQUIREMENTS.md for the requirement-to-page mapping. The exact suggested labels are not mandatory, but live KPIs, interactive charts and tables, EDA, a model prediction feature, and grounded assistance are required.
+- No new database, LLM, account, training data or models. V7's 112 source passages and saved model artifacts are retained unchanged. Dialogue rules are not disease diagnosis.

@@ -5,12 +5,36 @@ import re
 
 CROPS={'wheat':r'wheat|gandum|gehu|gehun','rice':r'rice|paddy|chawal|dhan','cotton':r'cotton|kapas'}
 OTHER=r'maize|corn|potato(?:es)?|tomato(?:es)?|sugarcane|mango|onion|chickpea|mustard|barley|vegetables'
-GREETING=r'(?:hi|hello|hey|salam|assalam o alaikum|assalamualaikum|good morning|good evening)[!. ]*'
+GREETING=r'(?:hi|hello|hey|salam|assalam[ -]?o[ -]?alaikum|assalamualaikum|assalamu alaikum|good morning|good afternoon|good evening|good night)[!. ]*'
 OFF_TOPIC=r'\b(?:password|router|laptop|computer|phone|cricket|football|movie|politics|bitcoin|programming|coding|market price|sell price|stock price)\b'
 FOLLOW=r'\b(?:what (?:should|can) i do|how (?:do|can|should) i|how (?:to|can i) (?:treat|control|prevent)|what treatment|what solution|it|this|that|them|these|they|yes|no|normal|weeks?|days?|months?|old|new|young|few|many|all|some|entire|spreading|stage|tillering|seedling|flowering|transplant|planted)\b'
 from .query_normalizer import normalize
 from .extended_topics import extended_topics
 from .farm_calculator import farm_calculation
+
+CROP_CHOICES=['Wheat','Rice','Cotton']
+SYMPTOM_CHOICES=['Yellow leaves','Leaf spots','Slow growth','Visible insects','Wilting','Something else']
+INTRO_CHOICES=['Yellow leaves','Leaf spots','Slow growth','Visible insects','Irrigation','Fertilizer','Sowing','Harvesting']
+# These words describe a request for help, not an observable field symptom.
+# A vague message should start a conversation rather than trigger a crop-care article.
+VAGUE_WORDS=set(('wheat rice cotton paddy crop crops plant plants field fields farm farming '
+    'my the a an i me we our you it this that there some any one all several many '
+    'is are am was were have has had do does did got get getting having can could would '
+    'should may might will want need please help advice advise tell ask question questions '
+    'about for on in with to of and but or as at from so very not something anything '
+    'issue issues problem problems trouble wrong matter bad good okay ok fine sick unwell '
+    'affected happening going what how why new else assistance solution solutions '
+    'more another much really bit little facing face experiencing ').split())
+
+def vague_request(text):
+    words=re.findall(r'[a-z]+|\d+', text.lower())
+    return bool(words) and all(w in VAGUE_WORDS for w in words)
+
+def greeting_text(current,period):
+    if re.match(r'(?:salam|assalam)',current): return 'Wa Alaikum Assalam!'
+    explicit=re.match(r'good (morning|afternoon|evening|night)',current)
+    if explicit and explicit.group(1)!='night': return 'Good '+explicit.group(1)+'!'
+    return {'morning':'Good morning!','afternoon':'Good afternoon!','evening':'Good evening!'}.get(period,'Hello!')
 
 def find_crops(text):
     return [crop for crop,pat in CROPS.items() if re.search(r'\b(?:'+pat+r')\b',text,re.I)]
@@ -106,32 +130,42 @@ def merge_context(crop,current,prior,crops):
 
 def follow_up(crop,topic,case):
     if topic=='stripe_rust':
-        if not has(case,r'\b(?:powder|pustules?|raised|rub|flat)\b'): return 'Are the yellow stripes raised or do they leave yellow-orange powder when rubbed, or are they flat marks?'
+        if not has(case,r'\b(?:powder|pustules?|raised|rub|flat)\b'): return 'Do the stripes leave yellow-orange powder when you rub a leaf gently?'
     if topic=='yellowing':
         if not has(case,r'\b(?:powder|raised|flat|brown border|mottled|mosaic|pustules?)\b'): return 'Are the patches flat and green-yellow, brown-edged, or raised and powdery? This helps separate deficiency from leaf disease.'
         if not has(case,r'\b(?:old|older|new|young|lower|upper)\b'): return 'Did the yellowing start on the older lower leaves or on new leaves?'
     if topic=='growth':
         age=has(case,r'\b(?:\d+\s*(?:day|week|month)s?|seedling|tillering|flowering|transplanted|panicle)\b')
         colour=has(case,r'\b(?:yellow|green|brown|pale|colour|color)\b')
-        if not age and not colour: return 'How old is the crop (days after sowing or transplanting), and are the leaves green, pale yellow or brown?'
         if not age: return 'How many days or weeks ago was the crop planted or transplanted?'
         if not colour: return 'Are the leaves dark green, pale yellow, or marked with brown spots?'
         if not has(case,r'\b(?:weed|weeds|water|irrigation|soil|flooding)\b'): return 'Are weeds or uneven water levels noticeable in the weaker areas?'
+    if topic=='disease':
+        if not has(case,r'\b(?:yellow|brown|spots?|powder|dry|wilt|curl|black|rot)\b'):
+            return 'What does the damage look like: spots, yellow leaves, dark stems, or wilting?'
+    if topic=='pest' and not has(case,r'\b(?:white|black|green|brown|small|large|wing|wings|holes|sticky|caterpillar)\b'):
+        return 'What do the insects look like, and where on the plant do you see them?'
     if topic in ('blast','brown_spot','blight','leaf_rust','whitefly','aphid','pest','curl','wilt') and not has(case,r'\b(?:spread|spreading|few|all|entire|whole field|some|plants affected)\b'):
         return 'Is the damage limited to a few plants or spreading across the field?'
     if topic in ('germination','seed') and not has(case,r'\b(?:days? ago|weeks? ago|\d+\s*(?:days?|weeks?)|planted|sown)\b'):
         return 'When did you sow the seed, and are the missing plants spread across the field or concentrated in patches?'
     if topic in ('water','nutrient','planting','yield') and not has(case,r'\b(?:district|village|lahore|multan|faisalabad|sahiwal|punjab|sindh|\d+\s*(?:days?|weeks?)|seedling|flowering|tillering|heading|stage)\b'):
         return 'Which district are you farming in, and what is the crop stage? I can use those details to narrow the guidance.'
+    if topic=='overview':
+        return 'What change did you notice first: leaf colour, spots, wilting, insects, or slow growth?'
     return None
 
-def chat(predictor,retriever,query,crop_context=None,previous_question=None):
+def chat(predictor,retriever,query,crop_context=None,previous_question=None,greeting_period=None):
     current=normalize(query)
     crops=find_crops(current)
     crop=crops[0] if len(crops)==1 else crop_context
     base={'status':'needs_detail','crop':crop,'message':'','issue':None,'prediction':None,'steps':[],'sources':[],'follow_up':None,'choices':[],'context_query':previous_question,'generation_mode':'local retrieval + source-linked response','response_kind':'guidance','normalized_query':current,'retrieval':{'status':'not_run','policy':'answer_first'}}
     if re.fullmatch(GREETING,current,re.I):
-        return dict(base,message='Assalam-o-Alaikum! Tell me which crop you are growing and what is happening in your field.',choices=['Wheat','Rice','Cotton'])
+        hello=greeting_text(current,greeting_period)
+        if crop:
+            return dict(base,message=f'{hello} You are growing {crop}. What would you like help with today?',choices=INTRO_CHOICES,context_query=crop)
+        return dict(base,status='needs_crop',message=f'{hello} How can I help you today? Which crop are you growing?',choices=CROP_CHOICES)
+
     if re.fullmatch(r'(?:thank you|thanks|thankyou|shukriya|ok|okay|got it)[.! ]*',current):
         return dict(base,message='You’re welcome. If you notice any changes in the crop, tell me and I can help you check the next steps.')
     calculation=farm_calculation(current)
@@ -145,9 +179,58 @@ def chat(predictor,retriever,query,crop_context=None,previous_question=None):
     if has(current,r'\b(?:weather (?:today|tomorrow|forecast)|rain (?:today|tomorrow)|market price|price today|today.{0,20}price|mandi (?:rate|price)|current price|current market)\b'):
         return dict(base,status='no_evidence',message='For planning today’s farm work, check your district forecast and current mandi rate before scheduling irrigation, spraying, harvesting or selling. This offline assistant does not provide live weather or market-price data.')
     if not crop:
-        return dict(base,status='needs_crop',crop=None,message='Start by comparing healthy and affected plants: look at leaves and roots, check soil moisture, and look for insects or unusual marks. Choose your crop so I can give the right next steps.',choices=['Wheat','Rice','Cotton'],context_query=current)
+        return dict(base,status='needs_crop',crop=None,message='Of course, I can help. Which crop are you growing?',choices=CROP_CHOICES,context_query=current)
     if has(current,OFF_TOPIC):
         return dict(base,status='no_evidence',message='I can help with farming questions for wheat, rice and cotton. This question is outside my agricultural knowledge.')
+    prior=normalize(previous_question or '')
+    # Selecting a crop is not a question about crop care. Keep a symptom supplied
+    # before crop selection; otherwise begin a fresh case and ask what happened.
+    crop_only=bool(re.fullmatch(r'(?:my\s+)?(?:'+CROPS[crop]+r')[.! ]*',current,re.I))
+    if crop_only:
+        carry=bool(prior and crop_context is None and not find_crops(prior)
+                   and not vague_request(prior) and detect_topics(crop,prior))
+        if not carry:
+            return dict(base,crop=crop,context_query=crop,message=f'You are growing {crop}. What is happening in your field, or what would you like to know?',choices=INTRO_CHOICES)
+    # Vague requests have no observed symptom or actionable management topic.
+    # A short request for next steps after a detailed question still uses its case.
+    prior_crops=find_crops(prior)
+    same_case=bool(prior and (not prior_crops or crop in prior_crops) and
+                   (not crop_context or crop_context==crop))
+    prior_topics=detect_topics(crop,prior) if same_case else []
+    next_steps=has(current,r'\b(?:what (?:can|should) i do|what next|how (?:can|should|do) i|tell me more|what about|any solution)\b')
+    affirmation=bool(re.fullmatch(r'(?:yes|yeah|yep|no|nope|sure|yes please)[.! ]*',current))
+    if not crop_only and (vague_request(current) or (affirmation and not prior_topics)) and not (prior_topics and next_steps):
+        second=vague_request(prior) and not re.fullmatch(r'(?:my\s+)?(?:'+CROPS[crop]+r')[.! ]*',prior,re.I) if prior else False
+        if second:
+            question=f'Let’s narrow it down. Which part of the {crop} plant looks affected: leaves, stems, roots, or the whole plant? Tell me what you can see.'
+        else:
+            question=f'I can help you work out what is wrong with your {crop}. What changes have you noticed in the plants?'
+        return dict(base,crop=crop,context_query=current,message=question,choices=['Leaves','Stems','Roots','Whole plant'] if second else SYMPTOM_CHOICES)
+    # If the farmer describes only the part of the plant, ask what is observed
+    # on that part. Do not deliver a crop-care article before symptoms exist.
+    part=re.fullmatch(r'(?:the |my )?(leaves?|stems?|roots?|whole plant|flowers?|bolls?|heads?)[.! ]*',current)
+    if part and not prior_topics:
+        name=part.group(1)
+        if name.startswith('lea'):
+            question='What do the leaves look like: yellow, spotted, curled, dry, or damaged by insects?'
+            choices=['Yellow leaves','Leaf spots','Curled leaves','Visible insects']
+        elif name.startswith('root'):
+            question='Are the roots healthy and pale, dark or rotting, or damaged? Are plants also wilting?'
+            choices=['Black roots','Root rot','Wilting']
+        elif name.startswith('stem'):
+            question='What do you see on the stems: holes, dark marks, broken stems, or wilting?'
+            choices=['Holes in stems','Dark marks','Wilting']
+        else:
+            question=f'What change have you noticed in the {name}: unusual colour, poor growth, wilting, or insects?'
+            choices=SYMPTOM_CHOICES
+        return dict(base,crop=crop,context_query=(crop+' | '+prior+' | '+current)[-800:],message=question,choices=choices)
+    # Short yes/no answers to the stripe-rust check refer to the question we
+    # asked, not to an unrelated new topic. Preserve the observation explicitly.
+    if same_case and 'stripe_rust' in prior_topics and not has(prior,r'\b(?:powder|pustules?|raised|rub|flat)\b'):
+        if re.fullmatch(r'(?:yes|yeah|yep|yes it does|yes they do)[.! ]*',current):
+            current='yes, yellow-orange powder when rubbed'
+        elif re.fullmatch(r'(?:no|nope|no it does not|no they do not)[.! ]*',current):
+            current='no powder when rubbed'
     case=merge_context(crop,current,previous_question,crops)
     base.update(crop=crop,context_query=case)
     topics=detect_topics(crop,case)
@@ -259,6 +342,8 @@ def chat(predictor,retriever,query,crop_context=None,previous_question=None):
         for action in actions:
             if action not in seen: seen.add(action); steps.append({'text':action,'source_id':r['id']})
     note=''
+    if broad and primary=='yellowing' and has(current,r'\bflat\b'):
+        note='Flat patches are useful information. Check the individual marks rather than assuming stripe rust from yellow colour alone. '
     if broad and primary=='yellowing' and has(case,r'\b(?:new|young|upper)\b') and has(case,r'\b(?:old|older|lower)\b'):
         note='Because you said both new and old leaves have patches, I would not assume nitrogen deficiency from colour alone. '
     if broad and has(case,r'\b(?:soil (?:is )?normal|normal soil|soil moisture (?:is )?normal|soil (?:is )?fine)\b'):

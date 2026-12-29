@@ -1,5 +1,6 @@
 """Optional browser test. pip install playwright; playwright install chromium."""
 import os
+from datetime import datetime, timezone
 from pathlib import Path
 from playwright.sync_api import sync_playwright,expect
 BASE=os.getenv('BASE_URL','http://127.0.0.1:8000')
@@ -11,15 +12,52 @@ def snap(page,name):
 
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH') or None,args=['--no-sandbox','--disable-dev-shm-usage','--disable-gpu','--single-process'])
-    page=browser.new_page(viewport={'width':1440,'height':900})
+    page=browser.new_page(viewport={'width':1440,'height':900}, timezone_id='Asia/Karachi')
+    page.clock.set_fixed_time(datetime(2026,12,30,3,0,tzinfo=timezone.utc))
     errors=[]
     page.on('pageerror',lambda e:errors.append(str(e)))
     page.goto(BASE)
     nav=page.get_by_role('navigation',name='Main navigation')
-    expect(page.get_by_role('heading',name='How can I help your farm?')).to_be_visible()
+    expect(page.locator('.welcome h1')).to_contain_text('Good morning!')
+    assert page.locator('.example-list button').count()==3
+    assert page.locator('.example-list button strong').all_text_contents()==['Wheat','Rice','Cotton']
+    expect(nav.get_by_role('button',name='Project dashboard')).to_have_attribute('aria-expanded','false')
+    assert nav.get_by_role('button',name='Overview',exact=True).count()==0
     expect(page.get_by_text('Assistant ready')).to_be_visible(timeout=20000)
     snap(page,'chat_home.png')
     composer=page.get_by_role('textbox',name='Write your farming question')
+    # The three crop cards select a crop, not a fabricated disease question.
+    page.locator('.example-list').get_by_role('button',name='Wheat Leaves, growth & water').click()
+    response=page.locator('.message.assistant').last
+    expect(response).to_contain_text('What is happening in your field',timeout=15000)
+    assert response.locator('.issue').count()==0
+    composer.fill('my weat croo has some issue')
+    composer.press('Enter')
+    expect(response).to_contain_text('What changes have you noticed',timeout=15000)
+    assert response.locator('.issue').count()==0
+    assert page.locator('.message.assistant .choices').count()==1
+    snap(page,'guided_question.png')
+    composer.fill('yellow patches')
+    composer.press('Enter')
+    expect(response.locator('.issue')).to_contain_text('Yellow patches and leaf yellowing',timeout=15000)
+    expect(response.locator('.steps')).to_be_visible()
+    expect(response.locator('.followup')).to_be_visible()
+    snap(page,'guided_answer.png')
+    page.get_by_role('button',name='New conversation').first.click()
+    expect(page.locator('.welcome h1')).to_contain_text('What can I help you with today?')
+    page.clock.set_fixed_time(datetime(2026,12,30,8,0,tzinfo=timezone.utc))
+    page.get_by_role('button',name='New conversation').first.click()
+    expect(page.locator('.welcome h1')).to_contain_text('Good afternoon!')
+    page.clock.set_fixed_time(datetime(2026,12,30,14,0,tzinfo=timezone.utc))
+    page.get_by_role('button',name='New conversation').first.click()
+    expect(page.locator('.welcome h1')).to_contain_text('Good evening!')
+    composer.fill('hi')
+    composer.press('Enter')
+    expect(response).to_contain_text('Good evening!',timeout=15000)
+    expect(response.get_by_role('button',name='Wheat',exact=True)).to_be_visible()
+    response.get_by_role('button',name='Wheat',exact=True).click()
+    expect(response).to_contain_text('What is happening in your field',timeout=15000)
+    page.get_by_role('button',name='New conversation').first.click()
     for q,issue in [('my wheat strips are yellow noew a days','Yellow rust'),
                     ('yellow patches on leaves, all new and old leave have yellow patches, soil is normal','Yellow patches and leaf yellowing'),
                     ('What should i do ? my rice crop has grouth rate so small.','Slow growth or poor establishment')]:
@@ -39,6 +77,8 @@ with sync_playwright() as p:
     assert page.locator('.message.assistant').last.locator('.source-list a').count()>0
     assert 'Similarity:' not in page.locator('.message.assistant').last.inner_text()
     snap(page,'chat_answer.png')
+    nav.get_by_role('button',name='Project dashboard').click()
+    expect(nav.get_by_role('button',name='Project dashboard')).to_have_attribute('aria-expanded','true')
     nav.get_by_role('button',name='Overview',exact=True).click()
     expect(page.get_by_role('heading',name='Agricultural data overview')).to_be_visible()
     expect(page.locator('.kpi').first).to_contain_text('7,949',timeout=15000)
@@ -78,12 +118,14 @@ with sync_playwright() as p:
     nav.get_by_role('button',name='Overview',exact=True).click()
     expect(page.locator('.kpi').first).to_contain_text('7,949')
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.wait_for_function("document.querySelector('.sidebar').getBoundingClientRect().right <= 1")
     snap(page,'mobile_overview.png')
     page.get_by_role('button',name='Open menu').click()
     nav.get_by_role('button',name='Ask assistant',exact=True).click()
     expect(composer).to_be_visible()
     assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+    page.wait_for_function("document.querySelector('.sidebar').getBoundingClientRect().right <= 1")
     snap(page,'mobile_chat.png')
     assert not errors,errors
     browser.close()
-    print('PASS: actionable answers for rough questions and follow-ups, no farmer-facing technical scores, source links, live Kaggle and labeled KPI filters, searchable/paged explorer, EDA chart, ML prediction/evaluation, methodology, chat retained across pages, mobile layout, no JS errors.')
+    print('PASS: guided crop selection, vague-query clarification, quick replies, time-dependent greeting, varied new-chat heading, three unique cards, collapsible dashboard, actionable answers for rough questions and follow-ups, no farmer-facing technical scores, source links, live Kaggle and labeled KPI filters, searchable/paged explorer, EDA chart, ML prediction/evaluation, methodology, chat retained across pages, mobile layout, no JS errors.')

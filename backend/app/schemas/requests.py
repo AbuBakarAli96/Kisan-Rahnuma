@@ -16,3 +16,4 @@ class ChatRequest(BaseModel):
     query:str=Field(min_length=2,max_length=800)
     crop_context:Literal['wheat','rice','cotton']|None=None
     previous_question:str|None=Field(default=None,max_length=800)
+    greeting_period:Literal['morning','afternoon','evening','night']|None=None
