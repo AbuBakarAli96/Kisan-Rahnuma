@@ -1,0 +1,1 @@
+PASS: actionable answers for rough questions and follow-ups, no farmer-facing technical scores, source links, live Kaggle and labeled KPI filters, searchable/paged explorer, EDA chart, ML prediction/evaluation, methodology, chat retained across pages, mobile layout, no JS errors.

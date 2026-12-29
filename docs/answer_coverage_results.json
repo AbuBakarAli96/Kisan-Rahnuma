@@ -1,0 +1,593 @@
+{
+  "previous_short_questions": [
+    {
+      "query": "whet leefs yeloo strpes",
+      "status": "answered",
+      "issue": "Yellow rust",
+      "actions": 4,
+      "sources": [
+        "D01",
+        "D03"
+      ],
+      "primary_normalized_similarity": 0.4482356
+    },
+    {
+      "query": "my rice cropp grouth vry low",
+      "status": "answered",
+      "issue": "Slow growth or poor establishment",
+      "actions": 5,
+      "sources": [
+        "D24",
+        "D26",
+        "D25"
+      ],
+      "primary_normalized_similarity": 0.50765814
+    },
+    {
+      "query": "whaet yelw paches both old new leavs",
+      "status": "answered",
+      "issue": "Yellow patches and leaf yellowing",
+      "actions": 5,
+      "sources": [
+        "D22",
+        "D23"
+      ],
+      "primary_normalized_similarity": 0.49059167
+    },
+    {
+      "query": "cottn leavs curly and small white bugs",
+      "status": "answered",
+      "issue": "Whitefly",
+      "actions": 3,
+      "sources": [
+        "D09"
+      ],
+      "primary_normalized_similarity": 0.57905113
+    },
+    {
+      "query": "gandum ke patay peelay hain kya karu",
+      "status": "answered",
+      "issue": "Yellow patches and leaf yellowing",
+      "actions": 5,
+      "sources": [
+        "D22",
+        "D23"
+      ],
+      "primary_normalized_similarity": 0.37747165
+    },
+    {
+      "query": "chawal ki fasal barh nahi rahi",
+      "status": "answered",
+      "issue": "Slow growth or poor establishment",
+      "actions": 5,
+      "sources": [
+        "D24",
+        "D26",
+        "D25"
+      ],
+      "primary_normalized_similarity": 0.50765814
+    },
+    {
+      "query": "kapas ke patay peelay hain",
+      "status": "answered",
+      "issue": "Yellow leaf investigation",
+      "actions": 3,
+      "sources": [
+        "D63"
+      ],
+      "primary_normalized_similarity": 0.5070302
+    },
+    {
+      "query": "rice harvst when?",
+      "status": "answered",
+      "issue": "Harvest readiness",
+      "actions": 3,
+      "sources": [
+        "D38"
+      ],
+      "primary_normalized_similarity": 0.4538872
+    },
+    {
+      "query": "wheat stroage after cuting",
+      "status": "answered",
+      "issue": "Drying and grain storage",
+      "actions": 3,
+      "sources": [
+        "D37"
+      ],
+      "primary_normalized_similarity": 0.47644187
+    },
+    {
+      "query": "cotten bolls falling down",
+      "status": "answered",
+      "issue": "Bud and boll shedding",
+      "actions": 3,
+      "sources": [
+        "D53"
+      ],
+      "primary_normalized_similarity": 0.53511292
+    },
+    {
+      "query": "rice dead hart central shoot dry",
+      "status": "answered",
+      "issue": "Stem borer symptoms",
+      "actions": 3,
+      "sources": [
+        "D46"
+      ],
+      "primary_normalized_similarity": 0.62289926
+    },
+    {
+      "query": "wheat black powder heads",
+      "status": "answered",
+      "issue": "Loose smut symptoms",
+      "actions": 3,
+      "sources": [
+        "D42"
+      ],
+      "primary_normalized_similarity": 0.63644382
+    },
+    {
+      "query": "wheat brown spots yellow halo",
+      "status": "answered",
+      "issue": "Tan spot symptoms",
+      "actions": 3,
+      "sources": [
+        "D43"
+      ],
+      "primary_normalized_similarity": 0.55007886
+    },
+    {
+      "query": "my cotton seed not sprouting",
+      "status": "answered",
+      "issue": "Seed germination and establishment",
+      "actions": 3,
+      "sources": [
+        "D55"
+      ],
+      "primary_normalized_similarity": 0.53881319
+    },
+    {
+      "query": "cottn germnaton low",
+      "status": "answered",
+      "issue": "Seed germination and establishment",
+      "actions": 3,
+      "sources": [
+        "D55"
+      ],
+      "primary_normalized_similarity": 0.54165962
+    },
+    {
+      "query": "rice plants sheath blight",
+      "status": "answered",
+      "issue": "Sheath blight symptoms",
+      "actions": 3,
+      "sources": [
+        "D45"
+      ],
+      "primary_normalized_similarity": 0.55406429
+    },
+    {
+      "query": "rice hoperburn brown planthopper",
+      "status": "answered",
+      "issue": "Brown planthopper symptoms",
+      "actions": 3,
+      "sources": [
+        "D47"
+      ],
+      "primary_normalized_similarity": 0.64808844
+    },
+    {
+      "query": "cotton jasssid damages leaf",
+      "status": "answered",
+      "issue": "Jassid (leafhopper) symptoms",
+      "actions": 3,
+      "sources": [
+        "D50"
+      ],
+      "primary_normalized_similarity": 0.54980631
+    },
+    {
+      "query": "wheat white powdr on leavs",
+      "status": "answered",
+      "issue": "Powdery mildew symptoms",
+      "actions": 3,
+      "sources": [
+        "D44"
+      ],
+      "primary_normalized_similarity": 0.64497151
+    },
+    {
+      "query": "cottn mealybug white cottony clusters",
+      "status": "answered",
+      "issue": "Mealybug symptoms",
+      "actions": 3,
+      "sources": [
+        "D51"
+      ],
+      "primary_normalized_similarity": 0.60756493
+    },
+    {
+      "query": "cotton yield low",
+      "status": "answered",
+      "issue": "Cotton yield and crop planning",
+      "actions": 3,
+      "sources": [
+        "D58"
+      ],
+      "primary_normalized_similarity": 0.49121859
+    },
+    {
+      "query": "how store rice grain after harvest",
+      "status": "answered",
+      "issue": "Dry and safely store rice grain",
+      "actions": 3,
+      "sources": [
+        "D092"
+      ],
+      "primary_normalized_similarity": 0.41655763
+    },
+    {
+      "query": "cotton crop picking when",
+      "status": "answered",
+      "issue": "Cotton picking and maturity",
+      "actions": 3,
+      "sources": [
+        "D40"
+      ],
+      "primary_normalized_similarity": 0.54225214
+    },
+    {
+      "query": "rice plants yellow leaves",
+      "status": "answered",
+      "issue": "Yellow leaf investigation",
+      "actions": 3,
+      "sources": [
+        "D62"
+      ],
+      "primary_normalized_similarity": 0.40028529
+    }
+  ],
+  "extended_questions": [
+    {
+      "query": "what is issue in rice crop , because it is not growing on normal ratio",
+      "status": "answered",
+      "issue": "Slow growth or poor establishment",
+      "actions": 5,
+      "sources": [
+        "D24",
+        "D26",
+        "D25"
+      ],
+      "primary_normalized_similarity": 0.4635478
+    },
+    {
+      "query": "my paddy plants are not developing",
+      "status": "answered",
+      "issue": "Slow growth or poor establishment",
+      "actions": 5,
+      "sources": [
+        "D24",
+        "D26",
+        "D25"
+      ],
+      "primary_normalized_similarity": 0.50679403
+    },
+    {
+      "query": "gandum seeds go too deep when sowing",
+      "status": "answered",
+      "issue": "Wheat sowing depth and emergence",
+      "actions": 3,
+      "sources": [
+        "D070"
+      ],
+      "primary_normalized_similarity": 0.26775473
+    },
+    {
+      "query": "wheat stem rust black marks",
+      "status": "answered",
+      "issue": "Possible stem rust (black rust)",
+      "actions": 3,
+      "sources": [
+        "D107"
+      ],
+      "primary_normalized_similarity": 0.53601998
+    },
+    {
+      "query": "wheat crop has fallen over after heavy rain",
+      "status": "answered",
+      "issue": "Wheat crop falling over",
+      "actions": 3,
+      "sources": [
+        "D075"
+      ],
+      "primary_normalized_similarity": 0.47482557
+    },
+    {
+      "query": "when first irrigation for wheat after rice",
+      "status": "answered",
+      "issue": "First irrigation and critical stages",
+      "actions": 3,
+      "sources": [
+        "D072"
+      ],
+      "primary_normalized_similarity": 0.44036266
+    },
+    {
+      "query": "how much seed per acre for rainfed wheat",
+      "status": "answered",
+      "issue": "Wheat seed rate and plant population",
+      "actions": 3,
+      "sources": [
+        "D071"
+      ],
+      "primary_normalized_similarity": 0.42313003
+    },
+    {
+      "query": "wheat heads have pink mold",
+      "status": "answered",
+      "issue": "Possible Fusarium head blight",
+      "actions": 3,
+      "sources": [
+        "D076"
+      ],
+      "primary_normalized_similarity": 0.38212509
+    },
+    {
+      "query": "wheat high temperature heat stress",
+      "status": "answered",
+      "issue": "Wheat heat stress and late sowing",
+      "actions": 3,
+      "sources": [
+        "D074"
+      ],
+      "primary_normalized_similarity": 0.37458181
+    },
+    {
+      "query": "rice leaves folded into tubes with silk",
+      "status": "answered",
+      "issue": "Rice leaf folder",
+      "actions": 3,
+      "sources": [
+        "D085"
+      ],
+      "primary_normalized_similarity": 0.41754947
+    },
+    {
+      "query": "chawal false smut balls on grain",
+      "status": "answered",
+      "issue": "Possible rice false smut",
+      "actions": 3,
+      "sources": [
+        "D087"
+      ],
+      "primary_normalized_similarity": 0.50644865
+    },
+    {
+      "query": "rice seedlings abnormally tall and pale",
+      "status": "answered",
+      "issue": "Possible bakanae disease",
+      "actions": 3,
+      "sources": [
+        "D086"
+      ],
+      "primary_normalized_similarity": 0.39070582
+    },
+    {
+      "query": "rice crop yellow orange leaves tungro",
+      "status": "answered",
+      "issue": "Possible rice tungro or virus-like symptoms",
+      "actions": 3,
+      "sources": [
+        "D109"
+      ],
+      "primary_normalized_similarity": 0.43757585
+    },
+    {
+      "query": "rice how to save irrigation water",
+      "status": "answered",
+      "issue": "Saving irrigation water in rice",
+      "actions": 3,
+      "sources": [
+        "D083"
+      ],
+      "primary_normalized_similarity": 0.3880006
+    },
+    {
+      "query": "rice crop flooded too much water",
+      "status": "answered",
+      "issue": "Rice water depth and uneven fields",
+      "actions": 3,
+      "sources": [
+        "D084"
+      ],
+      "primary_normalized_similarity": 0.33837213
+    },
+    {
+      "query": "rice direct seeding versus transplant",
+      "status": "answered",
+      "issue": "Direct-seeded rice",
+      "actions": 3,
+      "sources": [
+        "D081"
+      ],
+      "primary_normalized_similarity": 0.41812938
+    },
+    {
+      "query": "what nursery age for rice transplanting",
+      "status": "answered",
+      "issue": "Rice nursery and transplanting",
+      "actions": 3,
+      "sources": [
+        "D082"
+      ],
+      "primary_normalized_similarity": 0.47452772
+    },
+    {
+      "query": "too many rats cutting rice plants",
+      "status": "answered",
+      "issue": "Rice rodent damage",
+      "actions": 3,
+      "sources": [
+        "D089"
+      ],
+      "primary_normalized_similarity": 0.383643
+    },
+    {
+      "query": "how store paddy grain moisture",
+      "status": "answered",
+      "issue": "Dry and safely store rice grain",
+      "actions": 3,
+      "sources": [
+        "D092"
+      ],
+      "primary_normalized_similarity": 0.51696774
+    },
+    {
+      "query": "cotton bolls are black and rotting",
+      "status": "answered",
+      "issue": "Possible cotton boll rot",
+      "actions": 3,
+      "sources": [
+        "D097"
+      ],
+      "primary_normalized_similarity": 0.37407558
+    },
+    {
+      "query": "cottn seedling roots have galls",
+      "status": "answered",
+      "issue": "Possible cotton root-knot nematodes",
+      "actions": 3,
+      "sources": [
+        "D101"
+      ],
+      "primary_normalized_similarity": 0.37685434
+    },
+    {
+      "query": "cotton wilt with brown inside the stem",
+      "status": "answered",
+      "issue": "Possible cotton Fusarium wilt",
+      "actions": 3,
+      "sources": [
+        "D098"
+      ],
+      "primary_normalized_similarity": 0.4770789
+    },
+    {
+      "query": "cotton leaves yellow between the veins",
+      "status": "answered",
+      "issue": "Possible cotton Verticillium wilt",
+      "actions": 3,
+      "sources": [
+        "D099"
+      ],
+      "primary_normalized_similarity": 0.35288521
+    },
+    {
+      "query": "cotton angular leaf spot black arm",
+      "status": "answered",
+      "issue": "Possible cotton bacterial blight",
+      "actions": 3,
+      "sources": [
+        "D108"
+      ],
+      "primary_normalized_similarity": 0.45756289
+    },
+    {
+      "query": "cotton seedlings are dying at emergence",
+      "status": "answered",
+      "issue": "Cotton seedling rot and damping-off",
+      "actions": 3,
+      "sources": [
+        "D100"
+      ],
+      "primary_normalized_similarity": 0.49797347
+    },
+    {
+      "query": "cotton green caterpillars chewing leaves",
+      "status": "answered",
+      "issue": "Cotton leaf-eating caterpillars",
+      "actions": 3,
+      "sources": [
+        "D102"
+      ],
+      "primary_normalized_similarity": 0.36429931
+    },
+    {
+      "query": "cotton how to rotate crops",
+      "status": "answered",
+      "issue": "Cotton rotation for root health and pests",
+      "actions": 3,
+      "sources": [
+        "D103"
+      ],
+      "primary_normalized_similarity": 0.40247458
+    },
+    {
+      "query": "cotton watering during flowering",
+      "status": "answered",
+      "issue": "Cotton water during flowering and boll growth",
+      "actions": 3,
+      "sources": [
+        "D096"
+      ],
+      "primary_normalized_similarity": 0.39342671
+    },
+    {
+      "query": "cotton how to keep lint clean picking",
+      "status": "answered",
+      "issue": "Cotton picking and clean lint",
+      "actions": 3,
+      "sources": [
+        "D106"
+      ],
+      "primary_normalized_similarity": 0.4306304
+    },
+    {
+      "query": "how manage cotton fertilizer schedule",
+      "status": "answered",
+      "issue": "Cotton balanced nutrient planning",
+      "actions": 3,
+      "sources": [
+        "D095"
+      ],
+      "primary_normalized_similarity": 0.3735729
+    },
+    {
+      "query": "cotton strange changes in field",
+      "status": "answered",
+      "issue": "Cotton crop care",
+      "actions": 3,
+      "sources": [
+        "D069"
+      ],
+      "primary_normalized_similarity": 0.20538983
+    },
+    {
+      "query": "rice help with strange damage",
+      "status": "answered",
+      "issue": "Rice crop care",
+      "actions": 3,
+      "sources": [
+        "D068"
+      ],
+      "primary_normalized_similarity": 0.24176485
+    },
+    {
+      "query": "wheat how to care for crop",
+      "status": "answered",
+      "issue": "Wheat crop care",
+      "actions": 3,
+      "sources": [
+        "D067"
+      ],
+      "primary_normalized_similarity": 0.37096112
+    }
+  ],
+  "comparison": {
+    "v6_2_original_rough_questions_answered": 0,
+    "v7_original_rough_questions_answered": 24,
+    "v7_new_question_tests_answered": 33,
+    "note": "Curated functional cases, not independent field diagnosis accuracy or clinical/agronomic validation."
+  }
+}

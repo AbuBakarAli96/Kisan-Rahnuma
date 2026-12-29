@@ -1,0 +1,20 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> kisan-rahnuma@7.0.0 build
+> tsc --noEmit && vite build
+
+vite v6.4.6 building for production...
+transforming...
+✓ 2192 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                      0.42 kB │ gzip:   0.30 kB
+dist/assets/index-CvYIek92.css      17.83 kB │ gzip:   4.78 kB
+dist/assets/index-NmUt8Epi.js      246.46 kB │ gzip:  76.54 kB
+dist/assets/DataPages-Chd6nnEh.js  473.93 kB │ gzip: 136.73 kB
+✓ built in 6.41s
+npm notice
+npm notice New major version of npm available! 11.21.3 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
