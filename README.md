@@ -1,186 +1,332 @@
-# Kisan Rahnuma — IDS Semester Edition (V10 — Animated 3D farm & saved conversations)
+# Kisan Rahnuma 🌾
 
-A farmer-query intelligence and agricultural advisory project for Introduction to Data Science. The home page is a simple chat for wheat, rice and cotton. Open **Project dashboard** from the sidebar to reveal the separate pages that demonstrate the coursework requirements: historical CSV exploration, descriptive statistics, interactive Recharts charts, Logistic Regression predictions, model evaluation and methodology.
+**A source-grounded agricultural advisory assistant and data science dashboard for wheat, rice and cotton.**
 
-**No database, Ollama, cloud AI service, API key, authentication or LangGraph.** The assistant uses spelling normalization, a curated catalog, LangChain document chunking, TF-IDF/FAISS local similarity search and source-linked extracted guidance. It is an extractive retrieval-grounded assistant, not an LLM generating arbitrary text. If your instructor specifically expects a generative LLM in RAG, confirm acceptance of the extractive approach.
+Kisan Rahnuma is an Introduction to Data Science (IDS) semester project that helps farmers describe crop problems in their own words, understand possible causes and find practical next steps using agricultural reference material. It also provides an interactive dashboard for exploring historical farmer queries and demonstrating the machine learning workflow.
 
-## Quick start — Windows PowerShell
+**Developer:** Abu Bakar Ali  
+**Version:** 10.0 — guided conversation, animated 3D farm and saved chat history
 
-1. Extract the entire ZIP to Downloads. Stop any old API server with Ctrl+C.
-2. Open PowerShell and enter the extracted V10 backend. Change the path if your extraction folder is different.
+## Live project
 
-        cd "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v10_3D_Farm_and_History\kisan-rahnuma\backend"
+| Resource | Link |
+| --- | --- |
+| Farmer assistant and project dashboard | [Open the live application](https://kisan-rahnuma-web.onrender.com/) |
+| FastAPI backend | [Backend service](https://kisan-rahnuma.onrender.com/) |
+| Interactive API documentation | [Swagger UI](https://kisan-rahnuma.onrender.com/docs) |
+| Backend health check | [Health status](https://kisan-rahnuma.onrender.com/api/v1/health) |
+| Source code | [GitHub repository](https://github.com/AbuBakarAli96/Kisan-Rahnuma) |
 
-### Option A: reuse your existing V7 Python environment
+The frontend and backend are deployed separately on Render. If the backend is idle, allow it time to start before testing the assistant.
 
-If you already installed the V7 packages, start V10 using that interpreter (your current directory must be the new backend):
+## Problem and proposed solution
 
-        & "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v7_Farmer_First\kisan-rahnuma\backend\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+Farmers may describe crop symptoms using incomplete sentences, misspelled words or everyday language. Finding relevant agricultural information can be difficult without knowing the technical terms for a problem.
 
-Open http://127.0.0.1:8000. Keep this terminal open. No separate frontend command is needed because the built frontend is included.
+Kisan Rahnuma combines text preprocessing, machine learning and local document retrieval to understand farmer queries and present source-linked guidance. Its conversational interface asks focused follow-up questions when necessary, while a separate academic dashboard makes the underlying datasets and model performance accessible.
 
-### Option B: fresh environment (if the V7 interpreter is missing)
+## Key features
 
-Run the following one at a time from the V10 backend directory. Use Python 3.11 or 3.12 (64-bit). Your previous log showed Python 3.11.
+- **Three supported crops:** wheat, rice and cotton.
+- **Guided farmer conversations:** understands common rough English, spelling mistakes and selected Roman Urdu agricultural terms.
+- **Source-grounded assistance:** identifies relevant agricultural documents, presents actionable steps and includes source references.
+- **Context-aware questions:** retains the selected crop and recent observations during a conversation.
+- **Query classification:** predicts the agricultural query category with a trained Scikit-learn model.
+- **Interactive dashboard:** dataset-based KPIs, filters, searchable tables, Recharts visualizations and a model evaluation page.
+- **Exploratory Data Analysis:** ten Matplotlib/Seaborn figures and reproducible analysis code.
+- **Saved conversations:** chat history is stored in the user's browser using localStorage; no login or database is required.
+- **Animated welcome:** original pre-rendered Blender farm animation, animated branding and a time-aware greeting.
+- **Independent backend and frontend deployment:** FastAPI Docker web service and React static site on Render.
 
-        py -3.11 -m venv .venv
-        .\.venv\Scripts\python.exe -m pip install --upgrade pip
-        .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-        .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+## Screenshots
 
-If py -3.11 fails, run py -0p to inspect versions, or python --version and use python -m venv .venv with a compatible version. If no compatible version exists, install Python first. Do not run the venv interpreter until venv creation succeeds. If port 8000 is busy, stop the old server or use port 8001 and open http://127.0.0.1:8001.
+### Farmer assistant
 
-Alternative: double-click setup-windows.bat once, then start-windows.bat each time. No PowerShell activation is needed.
+![Animated welcome screen](docs/screenshots/v10_animated_welcome.png)
 
-### Test the app
+### Guided conversation
 
-- **Guided conversation:** send "hi", choose Wheat, then type "my weat croo has some issue". The assistant should ask what changes you see. Type "yellow patches"; the assistant provides sourced guidance and asks whether the marks are flat or powdery. Selecting a crop alone is not a request for a generic care article.
-- The 3 welcome cards select a crop. The welcome greeting uses the browser's local time, and each new conversation rotates through four question prompts.
-- Click **Project dashboard** to access the required academic pages; it starts collapsed in farmer chat.
+![Agricultural guidance with follow-up questions](docs/screenshots/guided_answer.png)
 
-- Ask assistant: "my wheet leavs yelow strpes", "my rice cropp grouth vry low", "gandum ke patay peelay hain". Each should return practical guidance and linked sources immediately. Try a new topic, such as "rice leaves folded with silk", "cotton bolls are black and rotting", or "wheat crop falling over after rain".
-- Overview: switch dataset and filter crop. The KPI totals change.
-- Explore data: search "pest", filter cotton, sort or page the rows.
-- EDA & insights: switch to labeled KCC to view query-type/state analysis.
-- Predictions: select wheat and describe yellow rust/stripes. Inspect predicted query category, model probabilities, classification report and confusion matrix.
-- About: trace dataset sources and limitations. Chat is preserved when changing pages, starting a new conversation or refreshing the browser.
+### Conversation history
 
-### Frontend development (only if editing React)
+![Saved conversations](docs/screenshots/v10_saved_history.png)
 
-Open a second PowerShell terminal in the V10 project root. Install Node.js 22+ LTS if needed.
+### Dashboard and EDA
 
-        cd frontend
-        npm ci
-        npm run dev
+![Dataset overview and KPIs](docs/screenshots/overview.png)
 
-Visit http://127.0.0.1:5173 while the backend runs at port 8000. To rebuild the bundled frontend, run npm run build. Refresh http://127.0.0.1:8000.
+![EDA and insights](docs/screenshots/eda.png)
 
-## Data provenance and two datasets
+### Machine learning predictions
 
-| Dataset | How used | Rows |
-|---|---|---:|
-| [Farmers Call Query (KCC) Data (Kaggle)](https://www.kaggle.com/datasets/daskoushik/farmers-call-query-data-qa) | EDA, derived data exploration | 178,939 original; 7,949 cleaned single-supported-crop records |
-| [KCC Cleaned English Dataset (Hugging Face)](https://huggingface.co/datasets/AnmolNimmala0/KCC-cleaned-english-dataset) | Historical labeled EDA, query category training and test | 30,000 sample |
-| Curated agricultural source summaries | Farmer-facing retrieval only | 112 passages |
+![Query classification and evaluation](docs/screenshots/predictions.png)
 
-The Kaggle raw file has ONLY questions and answers. 123 answers were missing; blank text is removed and questions deduplicated by normalized text. Crop is derived only when one supported crop is explicitly named (rice/paddy, wheat, cotton). Original Kaggle Q&A text is withheld from the exported CSV; only record ID, explicit crop and word counts are meaningful. Type and state are blank (not supplied). The labeled sample uses actual crop, category and state columns, with documented label merging. Historical answers and dose-bearing questions are withheld. Basic phone/email/name masking is not a complete privacy audit.
+## Technologies
 
-Historical Indian records are not real-time Pakistani data or independent diagnosis labels. The Kaggle listing was recorded as CC0 in the prior audit; rights/privacy review is still necessary. The labeled dataset card did not state an explicit reuse license; use the supplied artifacts privately for educational evaluation only while permissions are unresolved. **Do not publish the labeled CSV, trained model or an application exposing them until reuse permissions and privacy review are complete.** A different properly authorized labeled dataset may be needed for public submission.
+| Area | Tools |
+| --- | --- |
+| Frontend | React, TypeScript, Vite, Recharts, CSS |
+| Backend | Python, FastAPI, Uvicorn |
+| Data processing and storage | Pandas, NumPy, CSV, JSON |
+| EDA | Matplotlib, Seaborn, Jupyter |
+| Machine learning | Scikit-learn, TF-IDF, Logistic Regression, Joblib |
+| Retrieval | LangChain text splitting, TF-IDF vectorization, FAISS |
+| Visual assets | Blender |
+| Testing | Pytest and frontend/browser checks |
+| Version control and deployment | Git, GitHub, Docker, Render |
 
-## Architecture — easy to explain
+## Datasets and preprocessing
 
-    Kaggle questions/answers -> Python/Pandas/NumPy -> derived CSV -> Recharts + EDA
-    Labeled KCC -> cleaning -> TF-IDF -> Logistic Regression -> category prediction
-    Curated documents -> LangChain splitter -> TF-IDF vectors -> FAISS index
-    Farmer query -> spelling normalization -> crop + category -> retrieve -> source-linked reply
-    FastAPI serves CSV summaries, filters, prediction, and retrieval
-    React fetches API data -> Chat, Overview, Explore, EDA, Predictions, About
+| Source | Records | Purpose |
+| --- | ---: | --- |
+| [Farmers Call Query (KCC) Data — Kaggle](https://www.kaggle.com/datasets/daskoushik/farmers-call-query-data-qa) | 178,939 raw; 7,949 derived records | Historical data exploration and EDA |
+| [KCC Cleaned English Dataset — Hugging Face](https://huggingface.co/datasets/AnmolNimmala0/KCC-cleaned-english-dataset) | 30,000 cleaned labeled records | Query classification and labeled data analysis |
+| Curated agricultural sources | 112 passages | Source-grounded farmer assistance |
 
-Word TF-IDF similarity is combined with character TF-IDF similarity to handle misspellings; simple symptom/topic rules choose appropriate specific or broad passages. This is lexical vector retrieval, not neural embeddings or generative AI. The browser supplies short crop context in subsequent API calls. V10 stores conversations in browser localStorage only; the backend does not save them.
+The original Kaggle file contains questions and answers, not crop, state or query-type labels. Crop is derived from explicit crop terms; only records referring to one supported crop are retained. Missing/blank text and normalized duplicate questions are removed. The derived Kaggle export contains record identifiers, crop labels derived from the text, and question/answer lengths rather than original Q&A text. State and query type remain unavailable for this dataset.
 
-## Results and reproducibility
-- Baseline: majority-class classifier test accuracy 40.69%, macro F1 0.0964.
-- Logistic Regression: test accuracy 76.69%, macro F1 0.6852.
-- Stratified split: 21,000 train, 4,500 validation, 4,500 test. Normalized duplicate questions removed before split; only crop and question are inputs.
-- These metrics are the original model's held-out results, not V6 farm diagnosis accuracy. V6 retains the model and split; the prediction API accepts normalized rough input. Weak minority class performance and domain transfer remain limitations.
-- Ten generated figures, EDA output and notebook are included. See ml/reports/EDA_findings.md.
-- The local app is already trained and indexed. Do not rebuild anything just to run it.
+The separate labeled KCC dataset provides crop, question category and state information used for ML training and labeled EDA. The preprocessing code normalizes text, removes duplicate questions before splitting, maps categories and prepares CSVs. The two datasets are kept distinct so that the dashboard does not invent missing metadata.
 
-For notebooks, use the V6 venv (or existing V3 environment) from the backend:
+**EDA findings:** the filtered Kaggle data is strongly imbalanced (7,760 rice, 178 wheat, 11 cotton). Therefore its historical query counts cannot be interpreted as relative disease prevalence or agricultural production. The labeled dataset supports category and state analysis. See [EDA findings](ml/reports/EDA_findings.md) and the notebooks for figures and interpretation.
 
-        .\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
-        cd ..
-        .\backend\.venv\Scripts\python.exe ml/src/eda.py
-        .\backend\.venv\Scripts\python.exe -m jupyter notebook
+**Data responsibility:** These are historical Indian agricultural query records, not live conditions in Pakistan or confirmed diagnosis labels. The original dataset audit recorded the Kaggle listing as CC0; the labeled dataset card did not state an explicit reuse license. Public redistribution of the labeled dataset and model requires appropriate reuse permissions and privacy review. Basic text masking is not a complete privacy audit. See the [dataset audit](docs/Dataset_Audit.md) and source listings. Raw source files are not included in the project.
 
-Open ml/notebooks/02_eda.ipynb and run all cells. 01_inspect.ipynb describes inspection; 03_model.ipynb displays saved metrics, baseline and confusion matrix. To reproduce training, obtain the original datasets after checking permissions. Raw files are deliberately excluded from the ZIP. See docs/REBUILD_AND_DEPLOY.md.
+## How the system works
 
-## API endpoints
-At http://127.0.0.1:8000/docs (FastAPI Swagger):
-- GET /api/v1/health — loaded datasets/model/index.
-- GET /api/v1/meta/options — filters, source metadata, evaluation and knowledge sources.
-- GET /api/v1/stats/summary?source=kaggle&crop=rice — KPIs.
-- GET /api/v1/stats/charts?source=labelled&crop=wheat — chart series.
-- GET /api/v1/queries?source=labelled&search=rust&page=1 — filtered records.
-- POST /api/v1/predict — {"crop":"wheat","description":"yellow rust stripes on leaves"}.
-- POST /api/v1/chat — {"query":"my rice grows slowly"}; optional previous crop/question context.
+```mermaid
+flowchart TD
+    A[Farmer submits a question] --> B[FastAPI backend]
+    B --> C[Spelling and phrase normalization]
+    C --> D[Identify crop and conversational context]
+    D --> E[ML query category prediction]
+    D --> F[Retrieve relevant agricultural passages]
+    E --> G[Assemble source-linked guidance]
+    F --> G
+    G --> H[Answer and practical steps in React]
+    H --> I[Optional focused follow-up]
+    I --> A
+```
 
-## Testing
-From backend, after installing dev requirements: python -m pytest -q (use venv interpreter). Tests cover startup, CSV summaries, filters and pagination, model outputs, source references, misspelling, context, validation, arithmetic and answer-first behavior across the expanded topic collection, including optional follow-up and unfamiliar symptom fallback. Browser tests are in docs/browser_smoke.py; browser installation is required only for those tests.
+### 1. Data science and machine learning
 
-## Docker, GitHub and Render
-Backend Dockerfile, Render blueprint, .env.example, .gitignore and instructions are included. Public deployment and GitHub publication have not been performed: they require your account and data permissions. See docs/REBUILD_AND_DEPLOY.md. Final submission still needs your real GitHub, deployed frontend/backend and LinkedIn post URLs.
+Pandas and NumPy prepare the datasets. The query-classification model converts the crop and query text into TF-IDF features and uses Logistic Regression to predict a category, such as plant protection or cultural practices. The model is evaluated using a held-out test set, accuracy, macro F1 and a classification report/confusion matrix.
+
+| Evaluation measure | Majority-class baseline | Logistic Regression |
+| --- | ---: | ---: |
+| Test accuracy | 40.69% | **76.69%** |
+| Macro F1 | 0.0964 | **0.6852** |
+
+Stratified split: 21,000 training, 4,500 validation and 4,500 test records. These are the saved model's historical query-category results, not disease diagnosis accuracy or farmer-answer accuracy. Minority-category performance and transfer to new real-world queries remain limitations.
+
+### 2. Retrieval-augmented assistance
+
+The assistant's knowledge base is separate from the historical query datasets. It contains summaries of agricultural guidance from institutions and extension resources including Punjab Agriculture, IRRI and university extension services.
+
+1. LangChain's recursive text splitter prepares document chunks.
+2. TF-IDF transforms text into numerical vectors.
+3. FAISS supports local vector retrieval; a sparse cosine-similarity path is available when FAISS is unavailable.
+4. Word and character similarity, crop context and symptom/topic rules help rank relevant passages, including queries with misspellings.
+5. The backend assembles the reply from relevant passages, practical steps and source references. It asks focused questions when observations are incomplete.
+
+This is an **extractive, retrieval-grounded RAG-style assistant**. It does not use a generative LLM, an external AI API or a neural embedding service. Similarity scores measure relevance, not certainty of a crop diagnosis. Version 10 retains the farmer-first retrieval policy introduced in V7 instead of rejecting every passage below a fixed 75% cutoff.
+
+### 3. Data dashboard
+
+The React frontend requests actual CSV-derived data from FastAPI:
+
+- **Overview:** record counts and other KPIs with dataset/crop filters.
+- **Explore data:** search, filter, sort and page historical records.
+- **EDA & insights:** interactive charts and descriptive statistics.
+- **Predictions:** query category prediction, model probabilities and evaluation.
+- **Ask assistant:** source-grounded agricultural advice.
+- **About:** data sources, methodology and limitations.
+
+No hardcoded demonstration dataset is substituted for the API's statistics.
+
+## Run locally
+
+### Prerequisites
+
+- Git
+- Python 3.11 or 3.12
+- Node.js 22 LTS and npm
+
+### Step 1 — clone the repository
+
+```powershell
+git clone https://github.com/AbuBakarAli96/Kisan-Rahnuma.git
+cd Kisan-Rahnuma
+```
+
+### Step 2 — start the backend
+
+Open PowerShell from the project root and execute each command separately:
+
+```powershell
+cd backend
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Keep this terminal running. If you have Python 3.12 instead, use `py -3.12 -m venv .venv`. To list installed Python versions, run `py -0p`.
+
+- API documentation: <http://127.0.0.1:8000/docs>
+- Health endpoint: <http://127.0.0.1:8000/api/v1/health>
+
+For subsequent launches, reuse the virtual environment and run the last command again.
+
+### Step 3 — start the frontend
+
+Open a **second PowerShell terminal at the repository root**:
+
+```powershell
+cd frontend
+npm.cmd ci
+npm.cmd run dev
+```
+
+Open <http://127.0.0.1:5173>. Vite proxies the local API requests to the backend. Keep both terminals open.
+
+To build the frontend for production, run `npm.cmd run build` from the frontend directory. The build output is generated in `frontend/dist`.
+
+### Step 4 — test the application
+
+- Check that the health endpoint reports the model, retrieval index and CSV dataset as loaded.
+- Open the chat and enter: `my wheet leavs yelow strpes`.
+- Start a new conversation, select Rice, and describe slow crop growth.
+- Check the provided guidance and source references.
+- Reopen an earlier conversation from the sidebar.
+- Open the Project dashboard, change filters, inspect charts, and test a prediction.
+
+## API overview
+
+| Method | Endpoint | Purpose |
+| --- | --- | --- |
+| GET | `/api/v1/health` | Model, dataset and index status |
+| GET | `/api/v1/meta/options` | Filter options and model/source metadata |
+| GET | `/api/v1/stats/summary` | Filtered KPIs |
+| GET | `/api/v1/stats/charts` | Chart data |
+| GET | `/api/v1/queries` | Searchable, filtered records |
+| POST | `/api/v1/predict` | ML query category prediction |
+| POST | `/api/v1/chat` | Agricultural assistant response |
+
+Example request to the chat endpoint:
+
+```json
+{
+  "query": "My wheat leaves have yellow stripes. What should I do?"
+}
+```
+
+Full request schemas and responses are available in the [live Swagger UI](https://kisan-rahnuma.onrender.com/docs).
 
 ## Project structure
-    kisan-rahnuma/
-      backend/
-        app/main.py                      FastAPI entry point
-        app/routers/routes.py            API endpoints
-        app/repositories/queries.py      CSV/Pandas filters and pages
-        app/services/stats_service.py    Real data statistics
-        app/services/chat_service.py     Source-grounded answer flow
-        app/services/query_normalizer.py Spelling and phrase correction
-        app/ml/predictor.py              Saved Logistic Regression classifier
-        app/rag/ingest.py                LangChain chunking and FAISS indexing
-        app/rag/retriever.py             Word/character similarity search
-        data/                            Cleaned CSVs + source summaries
-        artifacts/                       Trained model, index, evaluation
-        tests/
-      frontend/src/ChatApp.tsx           Main conversation + navigation
-      frontend/src/DataPages.tsx         Overview, Explore, EDA, Predictions, About
-      frontend/src/api/client.ts        API requests
-      frontend/dist/                    Built frontend, ready to use
-      ml/src/                           Cleaning, EDA, training
-      ml/notebooks/                     Jupyter notebooks
-      ml/reports/                       Figures and findings
-      docs/                             Teacher requirements, viva guide, setup/tests
 
-## Screenshots of the local app
-![Farmer chat](docs/screenshots/chat_home.png)
-![Guided question](docs/screenshots/guided_question.png)
-![Guided advice](docs/screenshots/guided_answer.png)
-![Rice growth advice](docs/screenshots/chat_answer.png)
-![Live Kaggle dashboard](docs/screenshots/overview.png)
-![ML prediction](docs/screenshots/predictions.png)
+```text
+Kisan-Rahnuma/
+├── backend/
+│   ├── app/
+│   │   ├── core/           # Configuration and errors
+│   │   ├── ml/             # Model prediction
+│   │   ├── rag/            # Indexing and document retrieval
+│   │   ├── repositories/   # CSV data access
+│   │   ├── routers/        # API endpoints
+│   │   ├── schemas/        # Request validation
+│   │   └── services/       # Chat, normalization and statistics
+│   ├── data/               # CSV datasets and knowledge documents
+│   ├── artifacts/          # Model and retrieval artifacts
+│   ├── tests/              # Backend tests
+│   ├── Dockerfile
+│   └── requirements.txt
+├── frontend/               # React application and visual assets
+├── ml/
+│   ├── src/                # Cleaning, EDA and model training
+│   ├── notebooks/          # Analysis notebooks
+│   └── reports/            # EDA figures and findings
+├── design/blender/         # Editable 3D farm assets
+├── docs/                   # Screenshots and supporting documentation
+├── render.yaml             # Deployment configuration
+├── .gitignore
+└── README.md
+```
 
-## V7 — farmer-first answers and wider three-crop coverage
+## Reproduce the analysis and run tests
 
-- The fixed 75% gate is removed. Crop and detected topic select relevant evidence; the word and character TF-IDF score ranks passages. Strong lexical matches can help select safe guidance. Unfamiliar wording uses a curated crop care checklist, not an invented diagnosis.
-- All technical retrieval scores and rejection labels are removed from the chat UI (the API still provides truthful raw and normalized values for academic evaluation). The separate ML Predictions page remains available.
-- The answer explains what could be happening, gives practical source-linked steps, and asks optional follow-up questions only after providing guidance.
-- 112 curated passages cover wheat, rice and cotton. This extends the 66 passages in V6.2 by 46 original summaries of verified agricultural references, including Punjab Agriculture, IRRI, CCRI Multan and university extension. See docs/KNOWLEDGE_BASE.md. The local historical datasets and Logistic Regression classification model are unchanged.
-- LangChain and FAISS remain part of the local retrieval pipeline. The prebuilt sparse word matrix also supports equivalent cosine retrieval if FAISS is unavailable. The index is built in memory at startup. No database, server-side farmer account, LLM, cloud AI key or paid service is added.
-- A general crop guide is not a diagnosis. The system cannot know current field conditions without observations, and cannot invent a chemical dosage or live weather/market price. It is intended to help farmers decide what to inspect and do next, not replace local extension review.
+From the backend directory, install development dependencies and run the backend tests:
 
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.\.venv\Scripts\python.exe -m pytest -q
+```
 
-## V8 — guided conversation and simplified navigation
+From the project root, regenerate EDA figures and open the notebooks:
 
-- When the farmer selects a crop or describes an unspecified problem, the chat asks a focused question rather than repeating general crop-care steps. Quick replies help describe symptoms; if the user only identifies a plant part, the next prompt asks what is visible on that part.
-- If the farmer directly describes a symptom (or asks a specific cultivation question), the previous V7 answer-first retrieval remains in use. Crop-less symptom questions retain context when the user identifies the crop. For growth questions, crop age, leaf colour and water/weed observations are requested one at a time. The assistant does not ask for details already supplied in the case.
-- The backend remains stateless. React sends the selected crop and recent user observations with each request. A new conversation or explicit crop selection starts a fresh case, except when a farmer has provided a symptom and is answering the crop clarification. Old quick replies are no longer clickable after the conversation advances.
-- The welcome page contains exactly one tile per crop, adjusts the salutation to the browser's local clock (morning 05:00–11:59, afternoon 12:00–16:59, evening 17:00–21:59, otherwise Hello), and rotates four welcome prompts when a conversation is reset. The optional API greeting period is validated; no location or exact time is sent.
-- The **Project dashboard** group preserves all the teacher's academic functionality. See docs/DASHBOARD_REQUIREMENTS.md for the requirement-to-page mapping. The exact suggested labels are not mandatory, but live KPIs, interactive charts and tables, EDA, a model prediction feature, and grounded assistance are required.
-- No new database, LLM, account, training data or models. V7's 112 source passages and saved model artifacts are retained unchanged. Dialogue rules are not disease diagnosis.
+```powershell
+.\backend\.venv\Scripts\python.exe ml/src/eda.py
+.\backend\.venv\Scripts\python.exe -m jupyter notebook
+```
 
+Open `ml/notebooks/02_eda.ipynb` for EDA and `03_model.ipynb` for model results. Rebuilding model training data from raw sources requires obtaining the original datasets with appropriate permissions; see the [rebuild and deployment guide](docs/REBUILD_AND_DEPLOY.md).
 
-## V9 — animated brand and agriculture welcome
+## Docker and Render deployment
 
-- The selected magnifying glass and green leaf symbol represents inspection and crop care. The local transparent PNG is used in the sidebar, header, chat avatar and favicon.
-- Every new conversation introduces the magnifying glass first, then its leaf, then the name, followed by a time-aware greeting and three crop choices. The composer is usable throughout; the animation does not delay the API.
-- A locally bundled AI-generated illustration of a farmer inspecting a Punjab wheat field fades in below the welcome controls. It is illustrative, not a live image or field feed. The Describe → Analyze → Guide steps appear in order. All welcome art disappears as soon as a conversation begins.
-- CSS handles the short entrance animations and responsive layout; the browser's reduced-motion preference is respected. There are no added runtime dependencies or requests to external image services.
-- The backend, CSV data, ML classifier, retrieval logic and coursework pages are unchanged from V8. Existing Python environments and installed Node packages can be reused.
-- `docs/browser_branding.py` tests the new visuals, including replay, mobile layout and reduced motion.
+### Backend — Docker Web Service
 
-To update an existing V8 Git clone, extract the V8-to-V9 update-only archive directly into the clone root, replace matching files, then run `npm.cmd run build` in `frontend`. Do not overwrite your local `.venv` or publish restricted data.
+From the repository root:
 
+```powershell
+docker build -t kisan-rahnuma-api -f backend/Dockerfile .
+docker run --rm -p 8000:8000 kisan-rahnuma-api
+```
 
-## V10 — original Blender animation and browser conversation history
+Render settings:
 
-- A four-second seamless animated 3D miniature farm replaces the photograph: original modeled wheat, rice and cotton and a farmer moving his magnifier while the plants sway. Blender 4.3 rendered the animation; the frontend plays a small silent local MP4. This is pre-rendered 3D animation, not a live stream or a real-time WebGL renderer. An editable Blender project and procedural scene-generation script are in `design/blender/`. Blender is not required to run the web application. The animation has a pause/play control and respects reduced-motion preference.
-- A cream logo tile replaces the old pale green tile. The green leaf-magnifier logo and staged welcome remain.
-- Every nonempty conversation is saved immediately using browser localStorage (the storage key is `kisan-rahnuma.conversations.v1`). Starting a fresh conversation does not delete the old one. Select a conversation from the sidebar to resume its crop, context and sourced answers. Refresh or reopen the same app address in the same browser profile to restore the last active conversation. History includes single-chat deletion and Clear all.
-- No login, registration, database, or server-side chat persistence is added. A shared browser profile shares its saved conversations; clearing browser site data, private browsing, changing origin or a storage quota error can prevent persistence. History does not sync between devices. A storage error is shown if persistence fails.
-- The existing backend, training dataset, model and RAG artifacts remain byte-for-byte unchanged. See `docs/LOGIN_AND_HISTORY.md` for the future account design and `docs/browser_history_v10.py` for the integration tests.
+| Setting | Value |
+| --- | --- |
+| Service type | Web Service |
+| Runtime | Docker |
+| Branch | main |
+| Dockerfile | `./backend/Dockerfile` |
+| Docker build context | Repository root |
+| Health check | `/api/v1/health` |
+| `ALLOWED_ORIGINS` | `https://kisan-rahnuma-web.onrender.com` |
 
-To update an existing V9 clone: extract the update-only ZIP into the project root and replace matching files. Delete the unused previous photo at `frontend/src/assets/punjab-field.png` if still present. Run `npm.cmd run build` from the frontend. No new Python or Node dependencies.
+### Frontend — Static Site
+
+| Setting | Value |
+| --- | --- |
+| Service type | Static Site |
+| Branch | main |
+| Root directory | `frontend` |
+| Build command | `npm ci && npm run build` |
+| Publish directory | `dist` |
+| `VITE_API_URL` | `https://kisan-rahnuma.onrender.com/api/v1` |
+
+The provided `render.yaml` describes both services. Model and cleaned CSV artifacts must be present and readable by the backend for its health status to become ready. Keep private environment files, passwords and API keys out of Git.
+
+## Scope and limitations
+
+- The assistant supports wheat, rice and cotton only.
+- It provides educational guidance and possible causes, not a confirmed diagnosis or a substitute for local agricultural extension advice.
+- It does not access live weather, market prices or field sensor data.
+- Historical datasets may not represent local conditions or all farmer populations.
+- Conversation history stays in the current browser profile and app origin. It does not sync between devices; deleting site data can remove it.
+- The 3D scene is an original pre-rendered animation, not a live farm feed.
+- No database, login system or cloud LLM is required.
+
+## Academic documentation
+
+- [EDA findings](ml/reports/EDA_findings.md)
+- [Dataset audit](docs/Dataset_Audit.md)
+- [Knowledge base](docs/KNOWLEDGE_BASE.md)
+- [Dashboard requirements](docs/DASHBOARD_REQUIREMENTS.md)
+- [Viva guide](docs/VIVA_GUIDE.md)
+- [Rebuild and deployment instructions](docs/REBUILD_AND_DEPLOY.md)
+- [Conversation history design](docs/LOGIN_AND_HISTORY.md)
+
+## Acknowledgements
+
+Developed by **Abu Bakar Ali** as an IDS semester project. Agricultural information and historical datasets are attributed to their respective publishers. The project brings together data cleaning, EDA, machine learning, document retrieval and full-stack development in a practical farmer-focused application.
