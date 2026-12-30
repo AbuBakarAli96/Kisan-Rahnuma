@@ -1,0 +1,1 @@
+PASS: staged magnifier/leaf/wordmark/greeting sequence; real local logo, photo and favicon loaded; animation replays on new conversation; chat removes welcome artwork; responsive layout; reduced-motion support; no JS errors.

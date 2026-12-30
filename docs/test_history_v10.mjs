@@ -1,0 +1,33 @@
+// Run from project root: node docs/test_history_v10.mjs
+// No new dependencies. Bundle the actual TypeScript module with existing Vite/esbuild.
+import {createRequire} from 'node:module';
+import {mkdtempSync,rmSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {test,afterEach,after} from 'node:test';
+import assert from 'node:assert/strict';
+const require=createRequire(new URL('../frontend/package.json',import.meta.url));
+const {buildSync}=require('esbuild');
+const dir=mkdtempSync(join(tmpdir(),'kisan-history-'));
+const output=join(dir,'history.cjs');
+buildSync({entryPoints:[new URL('../frontend/src/history.ts',import.meta.url).pathname],bundle:true,platform:'node',format:'cjs',outfile:output});
+const h=require(output);
+const cache=new Map();
+globalThis.localStorage={getItem:k=>cache.get(k)??null,setItem:(k,v)=>cache.set(k,v)};
+const store=()=>({version:1,activeId:null,conversations:[]});
+const msg=(id,text)=>({id,text,role:'user'});
+const chat=(id,crop,text,t=Date.now())=>({id,title:text,createdAt:t,updatedAt:t,crop,previous:text,messages:[msg(1,text)]});
+afterEach(()=>{cache.clear();globalThis.localStorage={getItem:k=>cache.get(k)??null,setItem:(k,v)=>cache.set(k,v)}});
+after(()=>rmSync(dir,{recursive:true,force:true}));
+test('first launch is empty',()=>assert.deepEqual(h.readHistory(),{state:store(),warning:null}));
+test('first query saved and selected',()=>{const c=chat('first','wheat','yellow patches');const s=h.updateConversation(store(),c);assert.equal(s.activeId,'first');assert.equal(h.writeHistory(s),null);assert.deepEqual(h.readHistory().state,s)});
+test('new conversation can be blank without deleting old chat',()=>{let s=h.updateConversation(store(),chat('old','wheat','yellow patches'));s={...s,activeId:null};h.writeHistory(s);assert.equal(h.readHistory().state.activeId,null);assert.equal(h.readHistory().state.conversations.length,1)});
+test('two crop cases remain separate and sort latest first',()=>{let s=h.updateConversation(store(),chat('old','wheat','yellow patches',100));s=h.updateConversation(s,chat('new','rice','slow growth',200));h.writeHistory(s);const r=h.readHistory().state;assert.deepEqual(r.conversations.map(c=>c.crop),['rice','wheat']);assert.equal(r.activeId,'new')});
+test('reopen preserves full answer and previous context',()=>{const c=chat('wheat','wheat','yellow patches',100);c.messages.push({id:2,role:'assistant',text:'Check the leaves',response:{message:'Check the leaves',crop:'wheat',context_query:'yellow patches',issue:'Yellowing',follow_up:null,steps:[{text:'Check leaves',source_id:'a'}],sources:[{id:'a',title:'Guide',url:'https://example.com',text:'Guide'}],choices:[]}});let s=h.updateConversation(store(),c);s=h.updateConversation(s,chat('rice','rice','slow growth',200));s={...s,activeId:c.id};h.writeHistory(s);let r=h.readHistory().state;assert.equal(r.activeId,c.id);assert.deepEqual(r.conversations.find(x=>x.id===c.id),c)});
+test('update replaces one entry, not duplicates',()=>{let c=chat('same','wheat','first',100);let s=h.updateConversation(store(),c);s=h.updateConversation(s,{...c,updatedAt:200,messages:[...c.messages,msg(2,'second')]});assert.equal(s.conversations.length,1);assert.equal(s.conversations[0].messages.length,2)});
+test('delete active chat returns to blank while preserving others',()=>{let s=h.updateConversation(store(),chat('one','wheat','first'));s=h.updateConversation(s,chat('two','rice','second'));s=h.removeConversation(s,'two');assert.equal(s.activeId,null);assert.deepEqual(s.conversations.map(c=>c.id),['one'])});
+test('clear all persists empty state',()=>{h.writeHistory(h.updateConversation(store(),chat('one','wheat','first')));h.writeHistory(store());assert.deepEqual(h.readHistory().state,store())});
+test('invalid local JSON does not crash',()=>{cache.set(h.HISTORY_KEY,'{broken');assert.deepEqual(h.readHistory().state,store());assert.ok(h.readHistory().warning)});
+test('invalid record is skipped without discarding valid record',()=>{const s=h.updateConversation(store(),chat('valid','wheat','first'));s.conversations.push({id:'invalid'});h.writeHistory(s);assert.equal(h.readHistory().state.conversations.length,1);assert.ok(h.readHistory().warning)});
+test('quota errors return an explicit warning',()=>{globalThis.localStorage.setItem=()=>{throw Error('quota')};assert.match(h.writeHistory(store()),/could not be saved/)});
+test('conversation title prioritizes actual issue over hello/crop selection',()=>{assert.equal(h.conversationTitle([msg(1,'Hi'),msg(2,'Wheat'),msg(3,'yellow stripes')],'wheat'),'yellow stripes');assert.equal(h.conversationTitle([msg(1,'Wheat')],'wheat'),'Wheat consultation');assert.ok(h.conversationTitle([msg(1,'a'.repeat(800))],null).length<=55)});

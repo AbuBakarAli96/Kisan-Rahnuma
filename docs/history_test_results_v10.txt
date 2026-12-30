@@ -1,0 +1,20 @@
+✔ first launch is empty (2.864911ms)
+✔ first query saved and selected (1.03543ms)
+✔ new conversation can be blank without deleting old chat (0.635354ms)
+✔ two crop cases remain separate and sort latest first (0.663236ms)
+✔ reopen preserves full answer and previous context (0.896682ms)
+✔ update replaces one entry, not duplicates (0.412359ms)
+✔ delete active chat returns to blank while preserving others (0.547501ms)
+✔ clear all persists empty state (0.636386ms)
+✔ invalid local JSON does not crash (0.556778ms)
+✔ invalid record is skipped without discarding valid record (0.46159ms)
+✔ quota errors return an explicit warning (0.578929ms)
+✔ conversation title prioritizes actual issue over hello/crop selection (0.801865ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 31.074479

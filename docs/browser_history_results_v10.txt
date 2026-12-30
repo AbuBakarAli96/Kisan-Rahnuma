@@ -1,0 +1,1 @@
+PASS: actual 3D animation playback, pause/play and reduced motion; separate cases stored in localStorage; refresh restores active transcript including source links; reopen retains correct crop and context; individual deletion, clear all, interrupted question retry, mobile panel, and storage failure warning; no JavaScript errors.

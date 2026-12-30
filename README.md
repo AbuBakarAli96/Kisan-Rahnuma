@@ -1,4 +1,4 @@
-# Kisan Rahnuma — IDS Semester Edition (V8 — Guided conversation)
+# Kisan Rahnuma — IDS Semester Edition (V10 — Animated 3D farm & saved conversations)
 
 A farmer-query intelligence and agricultural advisory project for Introduction to Data Science. The home page is a simple chat for wheat, rice and cotton. Open **Project dashboard** from the sidebar to reveal the separate pages that demonstrate the coursework requirements: historical CSV exploration, descriptive statistics, interactive Recharts charts, Logistic Regression predictions, model evaluation and methodology.
 
@@ -7,13 +7,13 @@ A farmer-query intelligence and agricultural advisory project for Introduction t
 ## Quick start — Windows PowerShell
 
 1. Extract the entire ZIP to Downloads. Stop any old API server with Ctrl+C.
-2. Open PowerShell and enter the extracted V8 backend. Change the path if your extraction folder is different.
+2. Open PowerShell and enter the extracted V10 backend. Change the path if your extraction folder is different.
 
-        cd "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v8_Guided_Conversation\kisan-rahnuma\backend"
+        cd "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v10_3D_Farm_and_History\kisan-rahnuma\backend"
 
 ### Option A: reuse your existing V7 Python environment
 
-If you already installed the V7 packages, start V8 using that interpreter (your current directory must be the new backend):
+If you already installed the V7 packages, start V10 using that interpreter (your current directory must be the new backend):
 
         & "$env:USERPROFILE\Downloads\Kisan_Rahnuma_v7_Farmer_First\kisan-rahnuma\backend\.venv\Scripts\python.exe" -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 
@@ -21,7 +21,7 @@ Open http://127.0.0.1:8000. Keep this terminal open. No separate frontend comman
 
 ### Option B: fresh environment (if the V7 interpreter is missing)
 
-Run the following one at a time from the V8 backend directory. Use Python 3.11 or 3.12 (64-bit). Your previous log showed Python 3.11.
+Run the following one at a time from the V10 backend directory. Use Python 3.11 or 3.12 (64-bit). Your previous log showed Python 3.11.
 
         py -3.11 -m venv .venv
         .\.venv\Scripts\python.exe -m pip install --upgrade pip
@@ -43,11 +43,11 @@ Alternative: double-click setup-windows.bat once, then start-windows.bat each ti
 - Explore data: search "pest", filter cotton, sort or page the rows.
 - EDA & insights: switch to labeled KCC to view query-type/state analysis.
 - Predictions: select wheat and describe yellow rust/stripes. Inspect predicted query category, model probabilities, classification report and confusion matrix.
-- About: trace dataset sources and limitations. Chat stays in memory when changing pages.
+- About: trace dataset sources and limitations. Chat is preserved when changing pages, starting a new conversation or refreshing the browser.
 
 ### Frontend development (only if editing React)
 
-Open a second PowerShell terminal in the V8 project root. Install Node.js 22+ LTS if needed.
+Open a second PowerShell terminal in the V10 project root. Install Node.js 22+ LTS if needed.
 
         cd frontend
         npm ci
@@ -76,7 +76,7 @@ Historical Indian records are not real-time Pakistani data or independent diagno
     FastAPI serves CSV summaries, filters, prediction, and retrieval
     React fetches API data -> Chat, Overview, Explore, EDA, Predictions, About
 
-Word TF-IDF similarity is combined with character TF-IDF similarity to handle misspellings; simple symptom/topic rules choose appropriate specific or broad passages. This is lexical vector retrieval, not neural embeddings or generative AI. No chat history is saved; the browser supplies short context in subsequent API calls.
+Word TF-IDF similarity is combined with character TF-IDF similarity to handle misspellings; simple symptom/topic rules choose appropriate specific or broad passages. This is lexical vector retrieval, not neural embeddings or generative AI. The browser supplies short crop context in subsequent API calls. V10 stores conversations in browser localStorage only; the backend does not save them.
 
 ## Results and reproducibility
 - Baseline: majority-class classifier test accuracy 40.69%, macro F1 0.0964.
@@ -161,3 +161,26 @@ Backend Dockerfile, Render blueprint, .env.example, .gitignore and instructions 
 - The welcome page contains exactly one tile per crop, adjusts the salutation to the browser's local clock (morning 05:00–11:59, afternoon 12:00–16:59, evening 17:00–21:59, otherwise Hello), and rotates four welcome prompts when a conversation is reset. The optional API greeting period is validated; no location or exact time is sent.
 - The **Project dashboard** group preserves all the teacher's academic functionality. See docs/DASHBOARD_REQUIREMENTS.md for the requirement-to-page mapping. The exact suggested labels are not mandatory, but live KPIs, interactive charts and tables, EDA, a model prediction feature, and grounded assistance are required.
 - No new database, LLM, account, training data or models. V7's 112 source passages and saved model artifacts are retained unchanged. Dialogue rules are not disease diagnosis.
+
+
+## V9 — animated brand and agriculture welcome
+
+- The selected magnifying glass and green leaf symbol represents inspection and crop care. The local transparent PNG is used in the sidebar, header, chat avatar and favicon.
+- Every new conversation introduces the magnifying glass first, then its leaf, then the name, followed by a time-aware greeting and three crop choices. The composer is usable throughout; the animation does not delay the API.
+- A locally bundled AI-generated illustration of a farmer inspecting a Punjab wheat field fades in below the welcome controls. It is illustrative, not a live image or field feed. The Describe → Analyze → Guide steps appear in order. All welcome art disappears as soon as a conversation begins.
+- CSS handles the short entrance animations and responsive layout; the browser's reduced-motion preference is respected. There are no added runtime dependencies or requests to external image services.
+- The backend, CSV data, ML classifier, retrieval logic and coursework pages are unchanged from V8. Existing Python environments and installed Node packages can be reused.
+- `docs/browser_branding.py` tests the new visuals, including replay, mobile layout and reduced motion.
+
+To update an existing V8 Git clone, extract the V8-to-V9 update-only archive directly into the clone root, replace matching files, then run `npm.cmd run build` in `frontend`. Do not overwrite your local `.venv` or publish restricted data.
+
+
+## V10 — original Blender animation and browser conversation history
+
+- A four-second seamless animated 3D miniature farm replaces the photograph: original modeled wheat, rice and cotton and a farmer moving his magnifier while the plants sway. Blender 4.3 rendered the animation; the frontend plays a small silent local MP4. This is pre-rendered 3D animation, not a live stream or a real-time WebGL renderer. An editable Blender project and procedural scene-generation script are in `design/blender/`. Blender is not required to run the web application. The animation has a pause/play control and respects reduced-motion preference.
+- A cream logo tile replaces the old pale green tile. The green leaf-magnifier logo and staged welcome remain.
+- Every nonempty conversation is saved immediately using browser localStorage (the storage key is `kisan-rahnuma.conversations.v1`). Starting a fresh conversation does not delete the old one. Select a conversation from the sidebar to resume its crop, context and sourced answers. Refresh or reopen the same app address in the same browser profile to restore the last active conversation. History includes single-chat deletion and Clear all.
+- No login, registration, database, or server-side chat persistence is added. A shared browser profile shares its saved conversations; clearing browser site data, private browsing, changing origin or a storage quota error can prevent persistence. History does not sync between devices. A storage error is shown if persistence fails.
+- The existing backend, training dataset, model and RAG artifacts remain byte-for-byte unchanged. See `docs/LOGIN_AND_HISTORY.md` for the future account design and `docs/browser_history_v10.py` for the integration tests.
+
+To update an existing V9 clone: extract the update-only ZIP into the project root and replace matching files. Delete the unused previous photo at `frontend/src/assets/punjab-field.png` if still present. Run `npm.cmd run build` from the frontend. No new Python or Node dependencies.

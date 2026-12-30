@@ -24,6 +24,7 @@ with sync_playwright() as p:
     expect(nav.get_by_role('button',name='Project dashboard')).to_have_attribute('aria-expanded','false')
     assert nav.get_by_role('button',name='Overview',exact=True).count()==0
     expect(page.get_by_text('Assistant ready')).to_be_visible(timeout=20000)
+    expect(page.locator(".advice-stage").last).to_have_css("opacity", "1", timeout=10000)
     snap(page,'chat_home.png')
     composer=page.get_by_role('textbox',name='Write your farming question')
     # The three crop cards select a crop, not a fabricated disease question.
